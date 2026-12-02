@@ -1,0 +1,214 @@
+{
+    "kit_id": "test_09",
+    "split": "test",
+    "num_shapes": 5,
+    "shapes": [
+        {
+            "id": "rectangle_020",
+            "file": "shapes/rectangle_020.png",
+            "type": "rectangle",
+            "variant": "rectangle",
+            "color": "green",
+            "rgb": [
+                44,
+                160,
+                44
+            ],
+            "center_x": 160.83,
+            "center_y": 172.79,
+            "radius_px": 68.86,
+            "width_px": 128.9,
+            "height_px": 48.51,
+            "rotation_deg": 0.0,
+            "n_vertices": 4,
+            "vertices": [
+                [
+                    96.38,
+                    148.54
+                ],
+                [
+                    225.28,
+                    148.54
+                ],
+                [
+                    225.28,
+                    197.05
+                ],
+                [
+                    96.38,
+                    197.05
+                ]
+            ],
+            "bbox": [
+                96.38,
+                148.54,
+                225.28,
+                197.05
+            ],
+            "area_px": 6252.5
+        },
+        {
+            "id": "triangle_012",
+            "file": "shapes/triangle_012.png",
+            "type": "triangle",
+            "variant": "equilateral",
+            "color": "black",
+            "rgb": [
+                30,
+                30,
+                30
+            ],
+            "center_x": 147.84,
+            "center_y": 132.08,
+            "radius_px": 92.76,
+            "width_px": 140.24,
+            "height_px": 121.45,
+            "rotation_deg": 0.0,
+            "n_vertices": 3,
+            "vertices": [
+                [
+                    147.84,
+                    71.35
+                ],
+                [
+                    217.96,
+                    192.8
+                ],
+                [
+                    77.72,
+                    192.8
+                ]
+            ],
+            "bbox": [
+                77.72,
+                71.35,
+                217.96,
+                192.8
+            ],
+            "area_px": 8516.2
+        },
+        {
+            "id": "square_020",
+            "file": "shapes/square_020.png",
+            "type": "square",
+            "variant": "square",
+            "color": "pink",
+            "rgb": [
+                227,
+                119,
+                194
+            ],
+            "center_x": 137.45,
+            "center_y": 123.23,
+            "radius_px": 59.95,
+            "width_px": 84.78,
+            "height_px": 84.78,
+            "rotation_deg": 243.17,
+            "n_vertices": 4,
+            "vertices": [
+                [
+                    194.41,
+                    104.54
+                ],
+                [
+                    156.14,
+                    180.19
+                ],
+                [
+                    80.48,
+                    141.92
+                ],
+                [
+                    118.76,
+                    66.26
+                ]
+            ],
+            "bbox": [
+                80.48,
+                66.26,
+                194.41,
+                180.19
+            ],
+            "area_px": 7188.0
+        },
+        {
+            "id": "polygon_007",
+            "file": "shapes/polygon_007.png",
+            "type": "polygon",
+            "variant": "hexagon",
+            "color": "pink",
+            "rgb": [
+                227,
+                119,
+                194
+            ],
+            "center_x": 96.67,
+            "center_y": 108.98,
+            "radius_px": 83.5,
+            "width_px": 144.62,
+            "height_px": 167.0,
+            "rotation_deg": 232.85,
+            "n_vertices": 6,
+            "vertices": [
+                [
+                    163.22,
+                    159.4
+                ],
+                [
+                    86.28,
+                    191.83
+                ],
+                [
+                    19.72,
+                    141.41
+                ],
+                [
+                    30.12,
+                    58.56
+                ],
+                [
+                    107.06,
+                    26.13
+                ],
+                [
+                    173.62,
+                    76.55
+                ]
+            ],
+            "bbox": [
+                19.72,
+                26.13,
+                173.62,
+                191.83
+            ],
+            "area_px": 18113.9
+        },
+        {
+            "id": "circle_009",
+            "file": "shapes/circle_009.png",
+            "type": "circle",
+            "variant": "circle",
+            "color": "gray",
+            "rgb": [
+                110,
+                110,
+                110
+            ],
+            "center_x": 114.3,
+            "center_y": 135.06,
+            "radius_px": 101.83,
+            "width_px": 203.65,
+            "height_px": 203.65,
+            "rotation_deg": 0.0,
+            "n_vertices": 0,
+            "vertices": [],
+            "bbox": [
+                12.48,
+                33.23,
+                216.13,
+                236.88
+            ],
+            "area_px": 32573.2
+        }
+    ]
+}

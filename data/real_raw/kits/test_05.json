@@ -1,0 +1,338 @@
+{
+    "kit_id": "test_05",
+    "split": "test",
+    "num_shapes": 8,
+    "shapes": [
+        {
+            "id": "polygon_016",
+            "file": "shapes/polygon_016.png",
+            "type": "polygon",
+            "variant": "pentagon",
+            "color": "gray",
+            "rgb": [
+                110,
+                110,
+                110
+            ],
+            "center_x": 117.61,
+            "center_y": 117.14,
+            "radius_px": 102.73,
+            "width_px": 181.14,
+            "height_px": 172.28,
+            "rotation_deg": 208.2,
+            "n_vertices": 5,
+            "vertices": [
+                [
+                    158.31,
+                    193.06
+                ],
+                [
+                    47.39,
+                    177.86
+                ],
+                [
+                    27.57,
+                    67.68
+                ],
+                [
+                    126.24,
+                    14.78
+                ],
+                [
+                    207.04,
+                    92.27
+                ]
+            ],
+            "bbox": [
+                27.57,
+                14.78,
+                207.04,
+                193.06
+            ],
+            "area_px": 21563.5
+        },
+        {
+            "id": "circle_003",
+            "file": "shapes/circle_003.png",
+            "type": "circle",
+            "variant": "circle",
+            "color": "yellow",
+            "rgb": [
+                230,
+                180,
+                0
+            ],
+            "center_x": 123.56,
+            "center_y": 118.95,
+            "radius_px": 107.92,
+            "width_px": 215.83,
+            "height_px": 215.83,
+            "rotation_deg": 0.0,
+            "n_vertices": 0,
+            "vertices": [],
+            "bbox": [
+                15.64,
+                11.03,
+                231.47,
+                226.86
+            ],
+            "area_px": 36586.0
+        },
+        {
+            "id": "triangle_011",
+            "file": "shapes/triangle_011.png",
+            "type": "triangle",
+            "variant": "right",
+            "color": "brown",
+            "rgb": [
+                140,
+                86,
+                75
+            ],
+            "center_x": 97.77,
+            "center_y": 97.93,
+            "radius_px": 64.72,
+            "width_px": 84.46,
+            "height_px": 98.08,
+            "rotation_deg": 218.14,
+            "n_vertices": 3,
+            "vertices": [
+                [
+                    100.69,
+                    33.28
+                ],
+                [
+                    34.27,
+                    85.44
+                ],
+                [
+                    161.27,
+                    110.41
+                ]
+            ],
+            "bbox": [
+                34.27,
+                33.28,
+                161.27,
+                110.41
+            ],
+            "area_px": 4141.7
+        },
+        {
+            "id": "triangle_020",
+            "file": "shapes/triangle_020.png",
+            "type": "triangle",
+            "variant": "right",
+            "color": "black",
+            "rgb": [
+                30,
+                30,
+                30
+            ],
+            "center_x": 183.62,
+            "center_y": 133.28,
+            "radius_px": 62.02,
+            "width_px": 96.91,
+            "height_px": 77.44,
+            "rotation_deg": 0.0,
+            "n_vertices": 3,
+            "vertices": [
+                [
+                    135.16,
+                    172.0
+                ],
+                [
+                    232.07,
+                    172.0
+                ],
+                [
+                    135.16,
+                    94.56
+                ]
+            ],
+            "bbox": [
+                135.16,
+                94.56,
+                232.07,
+                172.0
+            ],
+            "area_px": 3752.1
+        },
+        {
+            "id": "triangle_002",
+            "file": "shapes/triangle_002.png",
+            "type": "triangle",
+            "variant": "right",
+            "color": "red",
+            "rgb": [
+                214,
+                39,
+                40
+            ],
+            "center_x": 88.4,
+            "center_y": 160.41,
+            "radius_px": 66.92,
+            "width_px": 114.94,
+            "height_px": 68.57,
+            "rotation_deg": 185.83,
+            "n_vertices": 3,
+            "vertices": [
+                [
+                    142.09,
+                    120.46
+                ],
+                [
+                    27.74,
+                    132.14
+                ],
+                [
+                    149.05,
+                    188.68
+                ]
+            ],
+            "bbox": [
+                27.74,
+                120.46,
+                149.05,
+                188.68
+            ],
+            "area_px": 3941.0
+        },
+        {
+            "id": "square_022",
+            "file": "shapes/square_022.png",
+            "type": "square",
+            "variant": "square",
+            "color": "red",
+            "rgb": [
+                214,
+                39,
+                40
+            ],
+            "center_x": 126.32,
+            "center_y": 124.49,
+            "radius_px": 105.79,
+            "width_px": 149.62,
+            "height_px": 149.62,
+            "rotation_deg": 18.66,
+            "n_vertices": 4,
+            "vertices": [
+                [
+                    31.51,
+                    77.56
+                ],
+                [
+                    173.26,
+                    29.68
+                ],
+                [
+                    221.14,
+                    171.43
+                ],
+                [
+                    79.39,
+                    219.31
+                ]
+            ],
+            "bbox": [
+                31.51,
+                29.68,
+                221.14,
+                219.31
+            ],
+            "area_px": 22384.8
+        },
+        {
+            "id": "rectangle_024",
+            "file": "shapes/rectangle_024.png",
+            "type": "rectangle",
+            "variant": "rectangle",
+            "color": "yellow",
+            "rgb": [
+                230,
+                180,
+                0
+            ],
+            "center_x": 144.75,
+            "center_y": 139.89,
+            "radius_px": 98.26,
+            "width_px": 178.59,
+            "height_px": 82.02,
+            "rotation_deg": 36.18,
+            "n_vertices": 4,
+            "vertices": [
+                [
+                    48.46,
+                    159.5
+                ],
+                [
+                    192.62,
+                    54.08
+                ],
+                [
+                    241.03,
+                    120.29
+                ],
+                [
+                    96.87,
+                    225.7
+                ]
+            ],
+            "bbox": [
+                48.46,
+                54.08,
+                241.03,
+                225.7
+            ],
+            "area_px": 14647.5
+        },
+        {
+            "id": "polygon_006",
+            "file": "shapes/polygon_006.png",
+            "type": "polygon",
+            "variant": "pentagon",
+            "color": "orange",
+            "rgb": [
+                255,
+                127,
+                14
+            ],
+            "center_x": 139.94,
+            "center_y": 138.23,
+            "radius_px": 62.76,
+            "width_px": 110.66,
+            "height_px": 105.24,
+            "rotation_deg": 0.0,
+            "n_vertices": 5,
+            "vertices": [
+                [
+                    139.94,
+                    85.61
+                ],
+                [
+                    195.27,
+                    125.81
+                ],
+                [
+                    174.14,
+                    190.85
+                ],
+                [
+                    105.74,
+                    190.85
+                ],
+                [
+                    84.61,
+                    125.81
+                ]
+            ],
+            "bbox": [
+                84.61,
+                85.61,
+                195.27,
+                190.85
+            ],
+            "area_px": 8047.2
+        }
+    ]
+}
