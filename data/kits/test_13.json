@@ -1,0 +1,210 @@
+{
+    "kit_id": "test_13",
+    "split": "test",
+    "num_shapes": 5,
+    "shapes": [
+        {
+            "id": "triangle_014",
+            "file": "shapes/triangle_014.png",
+            "type": "triangle",
+            "variant": "right",
+            "color": "purple",
+            "rgb": [
+                148,
+                103,
+                189
+            ],
+            "center_x": 136.27,
+            "center_y": 107.64,
+            "radius_px": 81.67,
+            "width_px": 95.8,
+            "height_px": 132.3,
+            "rotation_deg": 46.03,
+            "n_vertices": 3,
+            "vertices": [
+                [
+                    150.62,
+                    188.04
+                ],
+                [
+                    217.14,
+                    119.1
+                ],
+                [
+                    55.41,
+                    96.19
+                ]
+            ],
+            "bbox": [
+                55.41,
+                96.19,
+                217.14,
+                188.04
+            ],
+            "area_px": 6337.3
+        },
+        {
+            "id": "circle_002",
+            "file": "shapes/circle_002.png",
+            "type": "circle",
+            "variant": "circle",
+            "color": "black",
+            "rgb": [
+                30,
+                30,
+                30
+            ],
+            "center_x": 132.88,
+            "center_y": 134.2,
+            "radius_px": 111.32,
+            "width_px": 222.64,
+            "height_px": 222.64,
+            "rotation_deg": 0.0,
+            "n_vertices": 0,
+            "vertices": [],
+            "bbox": [
+                21.56,
+                22.88,
+                244.2,
+                245.52
+            ],
+            "area_px": 38930.2
+        },
+        {
+            "id": "polygon_020",
+            "file": "shapes/polygon_020.png",
+            "type": "polygon",
+            "variant": "pentagon",
+            "color": "yellow",
+            "rgb": [
+                230,
+                180,
+                0
+            ],
+            "center_x": 115.54,
+            "center_y": 153.78,
+            "radius_px": 90.31,
+            "width_px": 159.24,
+            "height_px": 151.45,
+            "rotation_deg": 0.0,
+            "n_vertices": 5,
+            "vertices": [
+                [
+                    115.54,
+                    78.06
+                ],
+                [
+                    195.16,
+                    135.9
+                ],
+                [
+                    164.75,
+                    229.5
+                ],
+                [
+                    66.34,
+                    229.5
+                ],
+                [
+                    35.92,
+                    135.9
+                ]
+            ],
+            "bbox": [
+                35.92,
+                78.06,
+                195.16,
+                229.5
+            ],
+            "area_px": 16663.8
+        },
+        {
+            "id": "rectangle_020",
+            "file": "shapes/rectangle_020.png",
+            "type": "rectangle",
+            "variant": "rectangle",
+            "color": "green",
+            "rgb": [
+                44,
+                160,
+                44
+            ],
+            "center_x": 160.83,
+            "center_y": 172.79,
+            "radius_px": 68.86,
+            "width_px": 128.9,
+            "height_px": 48.51,
+            "rotation_deg": 0.0,
+            "n_vertices": 4,
+            "vertices": [
+                [
+                    96.38,
+                    148.54
+                ],
+                [
+                    225.28,
+                    148.54
+                ],
+                [
+                    225.28,
+                    197.05
+                ],
+                [
+                    96.38,
+                    197.05
+                ]
+            ],
+            "bbox": [
+                96.38,
+                148.54,
+                225.28,
+                197.05
+            ],
+            "area_px": 6252.5
+        },
+        {
+            "id": "square_004",
+            "file": "shapes/square_004.png",
+            "type": "square",
+            "variant": "square",
+            "color": "green",
+            "rgb": [
+                44,
+                160,
+                44
+            ],
+            "center_x": 76.28,
+            "center_y": 157.25,
+            "radius_px": 61.63,
+            "width_px": 87.16,
+            "height_px": 87.16,
+            "rotation_deg": 298.15,
+            "n_vertices": 4,
+            "vertices": [
+                [
+                    94.15,
+                    98.26
+                ],
+                [
+                    135.27,
+                    175.12
+                ],
+                [
+                    58.41,
+                    216.23
+                ],
+                [
+                    17.3,
+                    139.38
+                ]
+            ],
+            "bbox": [
+                17.3,
+                98.26,
+                135.27,
+                216.23
+            ],
+            "area_px": 7597.1
+        }
+    ]
+}
