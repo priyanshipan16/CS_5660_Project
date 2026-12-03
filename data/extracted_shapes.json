@@ -1,0 +1,3962 @@
+[
+    {
+        "id": "circle_008",
+        "split": "development",
+        "source": "synthetic",
+        "actual_type": "circle",
+        "original_file": "shapes/circle_008.png",
+        "mask_file": "masks/circle_008.png",
+        "cutout_file": "cutouts/circle_008.png",
+        "iou": 0.9896141247902852,
+        "predicted_type": "circle",
+        "bounding_box": [
+            79,
+            83,
+            126,
+            126
+        ],
+        "width": 126,
+        "height": 126,
+        "area": 12338.5,
+        "perimeter": 415.06,
+        "vertices": 8,
+        "circularity": 0.9,
+        "aspect_ratio": 1.0,
+        "center": [
+            141,
+            145
+        ],
+        "color_rgb": [
+            112,
+            112,
+            112
+        ]
+    },
+    {
+        "id": "circle_024",
+        "split": "development",
+        "source": "synthetic",
+        "actual_type": "circle",
+        "original_file": "shapes/circle_024.png",
+        "mask_file": "masks/circle_024.png",
+        "cutout_file": "cutouts/circle_024.png",
+        "iou": 0.9923059617547807,
+        "predicted_type": "circle",
+        "bounding_box": [
+            17,
+            65,
+            168,
+            168
+        ],
+        "width": 168,
+        "height": 168,
+        "area": 21987.5,
+        "perimeter": 553.77,
+        "vertices": 8,
+        "circularity": 0.901,
+        "aspect_ratio": 1.0,
+        "center": [
+            100,
+            148
+        ],
+        "color_rgb": [
+            227,
+            120,
+            195
+        ]
+    },
+    {
+        "id": "circle_021",
+        "split": "development",
+        "source": "synthetic",
+        "actual_type": "circle",
+        "original_file": "shapes/circle_021.png",
+        "mask_file": "masks/circle_021.png",
+        "cutout_file": "cutouts/circle_021.png",
+        "iou": 0.9906178197600204,
+        "predicted_type": "circle",
+        "bounding_box": [
+            51,
+            37,
+            141,
+            141
+        ],
+        "width": 141,
+        "height": 141,
+        "area": 15468.5,
+        "perimeter": 464.52,
+        "vertices": 8,
+        "circularity": 0.9009,
+        "aspect_ratio": 1.0,
+        "center": [
+            121,
+            106
+        ],
+        "color_rgb": [
+            33,
+            120,
+            181
+        ]
+    },
+    {
+        "id": "circle_006",
+        "split": "development",
+        "source": "synthetic",
+        "actual_type": "circle",
+        "original_file": "shapes/circle_006.png",
+        "mask_file": "masks/circle_006.png",
+        "cutout_file": "cutouts/circle_006.png",
+        "iou": 0.9916280810065011,
+        "predicted_type": "circle",
+        "bounding_box": [
+            69,
+            21,
+            165,
+            165
+        ],
+        "width": 165,
+        "height": 165,
+        "area": 21147.5,
+        "perimeter": 544.11,
+        "vertices": 8,
+        "circularity": 0.8976,
+        "aspect_ratio": 1.0,
+        "center": [
+            150,
+            102
+        ],
+        "color_rgb": [
+            149,
+            104,
+            190
+        ]
+    },
+    {
+        "id": "circle_011",
+        "split": "development",
+        "source": "synthetic",
+        "actual_type": "circle",
+        "original_file": "shapes/circle_011.png",
+        "mask_file": "masks/circle_011.png",
+        "cutout_file": "cutouts/circle_011.png",
+        "iou": 0.9892282430213465,
+        "predicted_type": "circle",
+        "bounding_box": [
+            39,
+            89,
+            139,
+            139
+        ],
+        "width": 139,
+        "height": 139,
+        "area": 15028.0,
+        "perimeter": 458.27,
+        "vertices": 8,
+        "circularity": 0.8992,
+        "aspect_ratio": 1.0,
+        "center": [
+            108,
+            158
+        ],
+        "color_rgb": [
+            46,
+            161,
+            46
+        ]
+    },
+    {
+        "id": "circle_018",
+        "split": "development",
+        "source": "synthetic",
+        "actual_type": "circle",
+        "original_file": "shapes/circle_018.png",
+        "mask_file": "masks/circle_018.png",
+        "cutout_file": "cutouts/circle_018.png",
+        "iou": 0.9920708301812782,
+        "predicted_type": "circle",
+        "bounding_box": [
+            21,
+            30,
+            213,
+            213
+        ],
+        "width": 213,
+        "height": 213,
+        "area": 35389.5,
+        "perimeter": 703.31,
+        "vertices": 8,
+        "circularity": 0.8991,
+        "aspect_ratio": 1.0,
+        "center": [
+            126,
+            136
+        ],
+        "color_rgb": [
+            141,
+            87,
+            77
+        ]
+    },
+    {
+        "id": "circle_014",
+        "split": "development",
+        "source": "synthetic",
+        "actual_type": "circle",
+        "original_file": "shapes/circle_014.png",
+        "mask_file": "masks/circle_014.png",
+        "cutout_file": "cutouts/circle_014.png",
+        "iou": 0.9882941305781491,
+        "predicted_type": "circle",
+        "bounding_box": [
+            82,
+            17,
+            152,
+            152
+        ],
+        "width": 152,
+        "height": 152,
+        "area": 17981.0,
+        "perimeter": 500.9,
+        "vertices": 8,
+        "circularity": 0.9006,
+        "aspect_ratio": 1.0,
+        "center": [
+            157,
+            92
+        ],
+        "color_rgb": [
+            33,
+            33,
+            33
+        ]
+    },
+    {
+        "id": "circle_013",
+        "split": "development",
+        "source": "synthetic",
+        "actual_type": "circle",
+        "original_file": "shapes/circle_013.png",
+        "mask_file": "masks/circle_013.png",
+        "cutout_file": "cutouts/circle_013.png",
+        "iou": 0.9896833697822573,
+        "predicted_type": "circle",
+        "bounding_box": [
+            50,
+            68,
+            163,
+            163
+        ],
+        "width": 163,
+        "height": 163,
+        "area": 20802.5,
+        "perimeter": 538.46,
+        "vertices": 8,
+        "circularity": 0.9016,
+        "aspect_ratio": 1.0,
+        "center": [
+            131,
+            149
+        ],
+        "color_rgb": [
+            141,
+            88,
+            77
+        ]
+    },
+    {
+        "id": "polygon_022",
+        "split": "development",
+        "source": "synthetic",
+        "actual_type": "polygon",
+        "original_file": "shapes/polygon_022.png",
+        "mask_file": "masks/polygon_022.png",
+        "cutout_file": "cutouts/polygon_022.png",
+        "iou": 0.9888056412516527,
+        "predicted_type": "polygon",
+        "bounding_box": [
+            33,
+            80,
+            127,
+            130
+        ],
+        "width": 127,
+        "height": 130,
+        "area": 11162.5,
+        "perimeter": 423.89,
+        "vertices": 5,
+        "circularity": 0.7807,
+        "aspect_ratio": 0.9604,
+        "center": [
+            101,
+            146
+        ],
+        "color_rgb": [
+            255,
+            129,
+            17
+        ]
+    },
+    {
+        "id": "polygon_021",
+        "split": "development",
+        "source": "synthetic",
+        "actual_type": "polygon",
+        "original_file": "shapes/polygon_021.png",
+        "mask_file": "masks/polygon_021.png",
+        "cutout_file": "cutouts/polygon_021.png",
+        "iou": 0.9894112092803669,
+        "predicted_type": "polygon",
+        "bounding_box": [
+            66,
+            40,
+            148,
+            143
+        ],
+        "width": 148,
+        "height": 143,
+        "area": 14625.0,
+        "perimeter": 474.9,
+        "vertices": 6,
+        "circularity": 0.8149,
+        "aspect_ratio": 0.8713,
+        "center": [
+            139,
+            111
+        ],
+        "color_rgb": [
+            149,
+            105,
+            190
+        ]
+    },
+    {
+        "id": "polygon_013",
+        "split": "development",
+        "source": "synthetic",
+        "actual_type": "polygon",
+        "original_file": "shapes/polygon_013.png",
+        "mask_file": "masks/polygon_013.png",
+        "cutout_file": "cutouts/polygon_013.png",
+        "iou": 0.9901258045640725,
+        "predicted_type": "polygon",
+        "bounding_box": [
+            51,
+            61,
+            125,
+            145
+        ],
+        "width": 125,
+        "height": 145,
+        "area": 13474.0,
+        "perimeter": 452.82,
+        "vertices": 6,
+        "circularity": 0.8258,
+        "aspect_ratio": 0.8611,
+        "center": [
+            113,
+            132
+        ],
+        "color_rgb": [
+            214,
+            41,
+            42
+        ]
+    },
+    {
+        "id": "polygon_023",
+        "split": "development",
+        "source": "synthetic",
+        "actual_type": "polygon",
+        "original_file": "shapes/polygon_023.png",
+        "mask_file": "masks/polygon_023.png",
+        "cutout_file": "cutouts/polygon_023.png",
+        "iou": 0.9902070162389984,
+        "predicted_type": "polygon",
+        "bounding_box": [
+            23,
+            63,
+            157,
+            143
+        ],
+        "width": 157,
+        "height": 143,
+        "area": 15920.0,
+        "perimeter": 496.42,
+        "vertices": 6,
+        "circularity": 0.8118,
+        "aspect_ratio": 0.8747,
+        "center": [
+            100,
+            133
+        ],
+        "color_rgb": [
+            227,
+            121,
+            195
+        ]
+    },
+    {
+        "id": "polygon_024",
+        "split": "development",
+        "source": "synthetic",
+        "actual_type": "polygon",
+        "original_file": "shapes/polygon_024.png",
+        "mask_file": "masks/polygon_024.png",
+        "cutout_file": "cutouts/polygon_024.png",
+        "iou": 0.9799291617473436,
+        "predicted_type": "polygon",
+        "bounding_box": [
+            30,
+            129,
+            97,
+            101
+        ],
+        "width": 97,
+        "height": 101,
+        "area": 6635.0,
+        "perimeter": 326.39,
+        "vertices": 5,
+        "circularity": 0.7827,
+        "aspect_ratio": 0.9531,
+        "center": [
+            73,
+            178
+        ],
+        "color_rgb": [
+            142,
+            90,
+            79
+        ]
+    },
+    {
+        "id": "polygon_003",
+        "split": "development",
+        "source": "synthetic",
+        "actual_type": "polygon",
+        "original_file": "shapes/polygon_003.png",
+        "mask_file": "masks/polygon_003.png",
+        "cutout_file": "cutouts/polygon_003.png",
+        "iou": 0.9929798169737997,
+        "predicted_type": "polygon",
+        "bounding_box": [
+            16,
+            25,
+            221,
+            202
+        ],
+        "width": 221,
+        "height": 202,
+        "area": 31606.5,
+        "perimeter": 700.83,
+        "vertices": 6,
+        "circularity": 0.8087,
+        "aspect_ratio": 0.8699,
+        "center": [
+            126,
+            125
+        ],
+        "color_rgb": [
+            33,
+            120,
+            181
+        ]
+    },
+    {
+        "id": "polygon_015",
+        "split": "development",
+        "source": "synthetic",
+        "actual_type": "polygon",
+        "original_file": "shapes/polygon_015.png",
+        "mask_file": "masks/polygon_015.png",
+        "cutout_file": "cutouts/polygon_015.png",
+        "iou": 0.9920266487118607,
+        "predicted_type": "polygon",
+        "bounding_box": [
+            37,
+            27,
+            204,
+            197
+        ],
+        "width": 204,
+        "height": 197,
+        "area": 27940.5,
+        "perimeter": 655.65,
+        "vertices": 6,
+        "circularity": 0.8168,
+        "aspect_ratio": 0.8703,
+        "center": [
+            138,
+            125
+        ],
+        "color_rgb": [
+            46,
+            161,
+            46
+        ]
+    },
+    {
+        "id": "polygon_009",
+        "split": "development",
+        "source": "synthetic",
+        "actual_type": "polygon",
+        "original_file": "shapes/polygon_009.png",
+        "mask_file": "masks/polygon_009.png",
+        "cutout_file": "cutouts/polygon_009.png",
+        "iou": 0.9927193156952456,
+        "predicted_type": "polygon",
+        "bounding_box": [
+            49,
+            41,
+            196,
+            174
+        ],
+        "width": 196,
+        "height": 174,
+        "area": 24866.5,
+        "perimeter": 618.26,
+        "vertices": 6,
+        "circularity": 0.8175,
+        "aspect_ratio": 0.8714,
+        "center": [
+            146,
+            127
+        ],
+        "color_rgb": [
+            33,
+            120,
+            181
+        ]
+    },
+    {
+        "id": "rectangle_001",
+        "split": "development",
+        "source": "synthetic",
+        "actual_type": "rectangle",
+        "original_file": "shapes/rectangle_001.png",
+        "mask_file": "masks/rectangle_001.png",
+        "cutout_file": "cutouts/rectangle_001.png",
+        "iou": 0.9922885572139304,
+        "predicted_type": "rectangle",
+        "bounding_box": [
+            55,
+            57,
+            134,
+            60
+        ],
+        "width": 134,
+        "height": 60,
+        "area": 7847.0,
+        "perimeter": 384.0,
+        "vertices": 4,
+        "circularity": 0.6687,
+        "aspect_ratio": 0.4436,
+        "center": [
+            121,
+            86
+        ],
+        "color_rgb": [
+            228,
+            122,
+            195
+        ]
+    },
+    {
+        "id": "rectangle_010",
+        "split": "development",
+        "source": "synthetic",
+        "actual_type": "rectangle",
+        "original_file": "shapes/rectangle_010.png",
+        "mask_file": "masks/rectangle_010.png",
+        "cutout_file": "cutouts/rectangle_010.png",
+        "iou": 0.9866513012580428,
+        "predicted_type": "rectangle",
+        "bounding_box": [
+            38,
+            16,
+            173,
+            220
+        ],
+        "width": 173,
+        "height": 220,
+        "area": 20548.0,
+        "perimeter": 648.44,
+        "vertices": 4,
+        "circularity": 0.6141,
+        "aspect_ratio": 0.5487,
+        "center": [
+            124,
+            125
+        ],
+        "color_rgb": [
+            215,
+            42,
+            43
+        ]
+    },
+    {
+        "id": "rectangle_002",
+        "split": "development",
+        "source": "synthetic",
+        "actual_type": "rectangle",
+        "original_file": "shapes/rectangle_002.png",
+        "mask_file": "masks/rectangle_002.png",
+        "cutout_file": "cutouts/rectangle_002.png",
+        "iou": 0.985064792444542,
+        "predicted_type": "rectangle",
+        "bounding_box": [
+            22,
+            54,
+            219,
+            158
+        ],
+        "width": 219,
+        "height": 158,
+        "area": 17942.5,
+        "perimeter": 625.23,
+        "vertices": 4,
+        "circularity": 0.5768,
+        "aspect_ratio": 0.4557,
+        "center": [
+            130,
+            132
+        ],
+        "color_rgb": [
+            34,
+            34,
+            34
+        ]
+    },
+    {
+        "id": "rectangle_012",
+        "split": "development",
+        "source": "synthetic",
+        "actual_type": "rectangle",
+        "original_file": "shapes/rectangle_012.png",
+        "mask_file": "masks/rectangle_012.png",
+        "cutout_file": "cutouts/rectangle_012.png",
+        "iou": 0.9853537852548243,
+        "predicted_type": "rectangle",
+        "bounding_box": [
+            93,
+            69,
+            145,
+            150
+        ],
+        "width": 145,
+        "height": 150,
+        "area": 9947.5,
+        "perimeter": 426.08,
+        "vertices": 4,
+        "circularity": 0.6886,
+        "aspect_ratio": 0.5627,
+        "center": [
+            164,
+            143
+        ],
+        "color_rgb": [
+            227,
+            121,
+            195
+        ]
+    },
+    {
+        "id": "rectangle_006",
+        "split": "development",
+        "source": "synthetic",
+        "actual_type": "rectangle",
+        "original_file": "shapes/rectangle_006.png",
+        "mask_file": "masks/rectangle_006.png",
+        "cutout_file": "cutouts/rectangle_006.png",
+        "iou": 0.9859298013917813,
+        "predicted_type": "rectangle",
+        "bounding_box": [
+            20,
+            55,
+            219,
+            155
+        ],
+        "width": 219,
+        "height": 155,
+        "area": 19404.5,
+        "perimeter": 637.97,
+        "vertices": 4,
+        "circularity": 0.5991,
+        "aspect_ratio": 0.4993,
+        "center": [
+            129,
+            132
+        ],
+        "color_rgb": [
+            215,
+            42,
+            43
+        ]
+    },
+    {
+        "id": "rectangle_022",
+        "split": "development",
+        "source": "synthetic",
+        "actual_type": "rectangle",
+        "original_file": "shapes/rectangle_022.png",
+        "mask_file": "masks/rectangle_022.png",
+        "cutout_file": "cutouts/rectangle_022.png",
+        "iou": 0.9877489946694099,
+        "predicted_type": "rectangle",
+        "bounding_box": [
+            84,
+            33,
+            71,
+            181
+        ],
+        "width": 71,
+        "height": 181,
+        "area": 10457.0,
+        "perimeter": 482.43,
+        "vertices": 4,
+        "circularity": 0.5646,
+        "aspect_ratio": 0.3408,
+        "center": [
+            118,
+            123
+        ],
+        "color_rgb": [
+            150,
+            106,
+            190
+        ]
+    },
+    {
+        "id": "rectangle_018",
+        "split": "development",
+        "source": "synthetic",
+        "actual_type": "rectangle",
+        "original_file": "shapes/rectangle_018.png",
+        "mask_file": "masks/rectangle_018.png",
+        "cutout_file": "cutouts/rectangle_018.png",
+        "iou": 0.9879785704952306,
+        "predicted_type": "rectangle",
+        "bounding_box": [
+            43,
+            53,
+            194,
+            126
+        ],
+        "width": 194,
+        "height": 126,
+        "area": 15050.0,
+        "perimeter": 562.19,
+        "vertices": 4,
+        "circularity": 0.5984,
+        "aspect_ratio": 0.4801,
+        "center": [
+            139,
+            115
+        ],
+        "color_rgb": [
+            149,
+            105,
+            190
+        ]
+    },
+    {
+        "id": "rectangle_004",
+        "split": "development",
+        "source": "synthetic",
+        "actual_type": "rectangle",
+        "original_file": "shapes/rectangle_004.png",
+        "mask_file": "masks/rectangle_004.png",
+        "cutout_file": "cutouts/rectangle_004.png",
+        "iou": 1.0,
+        "predicted_type": "rectangle",
+        "bounding_box": [
+            64,
+            98,
+            171,
+            76
+        ],
+        "width": 171,
+        "height": 76,
+        "area": 12750.0,
+        "perimeter": 490.0,
+        "vertices": 4,
+        "circularity": 0.6673,
+        "aspect_ratio": 0.4412,
+        "center": [
+            149,
+            135
+        ],
+        "color_rgb": [
+            141,
+            87,
+            76
+        ]
+    },
+    {
+        "id": "square_012",
+        "split": "development",
+        "source": "synthetic",
+        "actual_type": "square",
+        "original_file": "shapes/square_012.png",
+        "mask_file": "masks/square_012.png",
+        "cutout_file": "cutouts/square_012.png",
+        "iou": 0.9910717828657593,
+        "predicted_type": "square",
+        "bounding_box": [
+            10,
+            21,
+            224,
+            224
+        ],
+        "width": 224,
+        "height": 224,
+        "area": 24976.0,
+        "perimeter": 631.91,
+        "vertices": 4,
+        "circularity": 0.786,
+        "aspect_ratio": 1.0,
+        "center": [
+            121,
+            132
+        ],
+        "color_rgb": [
+            230,
+            181,
+            2
+        ]
+    },
+    {
+        "id": "square_024",
+        "split": "development",
+        "source": "synthetic",
+        "actual_type": "square",
+        "original_file": "shapes/square_024.png",
+        "mask_file": "masks/square_024.png",
+        "cutout_file": "cutouts/square_024.png",
+        "iou": 0.9820427470217239,
+        "predicted_type": "square",
+        "bounding_box": [
+            78,
+            86,
+            136,
+            136
+        ],
+        "width": 136,
+        "height": 136,
+        "area": 11215.5,
+        "perimeter": 457.4,
+        "vertices": 4,
+        "circularity": 0.6736,
+        "aspect_ratio": 0.9984,
+        "center": [
+            145,
+            153
+        ],
+        "color_rgb": [
+            34,
+            34,
+            34
+        ]
+    },
+    {
+        "id": "square_015",
+        "split": "development",
+        "source": "synthetic",
+        "actual_type": "square",
+        "original_file": "shapes/square_015.png",
+        "mask_file": "masks/square_015.png",
+        "cutout_file": "cutouts/square_015.png",
+        "iou": 0.9906221821460776,
+        "predicted_type": "square",
+        "bounding_box": [
+            29,
+            32,
+            210,
+            210
+        ],
+        "width": 210,
+        "height": 210,
+        "area": 21955.0,
+        "perimeter": 608.71,
+        "vertices": 4,
+        "circularity": 0.7446,
+        "aspect_ratio": 1.0,
+        "center": [
+            133,
+            136
+        ],
+        "color_rgb": [
+            255,
+            128,
+            16
+        ]
+    },
+    {
+        "id": "square_006",
+        "split": "development",
+        "source": "synthetic",
+        "actual_type": "square",
+        "original_file": "shapes/square_006.png",
+        "mask_file": "masks/square_006.png",
+        "cutout_file": "cutouts/square_006.png",
+        "iou": 0.9900805951642901,
+        "predicted_type": "square",
+        "bounding_box": [
+            56,
+            50,
+            166,
+            165
+        ],
+        "width": 166,
+        "height": 165,
+        "area": 19085.5,
+        "perimeter": 588.29,
+        "vertices": 4,
+        "circularity": 0.693,
+        "aspect_ratio": 0.9978,
+        "center": [
+            138,
+            132
+        ],
+        "color_rgb": [
+            149,
+            105,
+            190
+        ]
+    },
+    {
+        "id": "square_010",
+        "split": "development",
+        "source": "synthetic",
+        "actual_type": "square",
+        "original_file": "shapes/square_010.png",
+        "mask_file": "masks/square_010.png",
+        "cutout_file": "cutouts/square_010.png",
+        "iou": 0.982554945054945,
+        "predicted_type": "square",
+        "bounding_box": [
+            125,
+            31,
+            120,
+            120
+        ],
+        "width": 120,
+        "height": 120,
+        "area": 7158.0,
+        "perimeter": 338.93,
+        "vertices": 4,
+        "circularity": 0.7831,
+        "aspect_ratio": 0.9971,
+        "center": [
+            184,
+            90
+        ],
+        "color_rgb": [
+            230,
+            181,
+            4
+        ]
+    },
+    {
+        "id": "square_013",
+        "split": "development",
+        "source": "synthetic",
+        "actual_type": "square",
+        "original_file": "shapes/square_013.png",
+        "mask_file": "masks/square_013.png",
+        "cutout_file": "cutouts/square_013.png",
+        "iou": 0.9854879918242208,
+        "predicted_type": "square",
+        "bounding_box": [
+            88,
+            82,
+            120,
+            119
+        ],
+        "width": 120,
+        "height": 119,
+        "area": 9594.0,
+        "perimeter": 418.94,
+        "vertices": 4,
+        "circularity": 0.6869,
+        "aspect_ratio": 0.9975,
+        "center": [
+            147,
+            140
+        ],
+        "color_rgb": [
+            255,
+            129,
+            18
+        ]
+    },
+    {
+        "id": "square_011",
+        "split": "development",
+        "source": "synthetic",
+        "actual_type": "square",
+        "original_file": "shapes/square_011.png",
+        "mask_file": "masks/square_011.png",
+        "cutout_file": "cutouts/square_011.png",
+        "iou": 0.991672218520986,
+        "predicted_type": "square",
+        "bounding_box": [
+            41,
+            48,
+            143,
+            142
+        ],
+        "width": 143,
+        "height": 142,
+        "area": 17745.5,
+        "perimeter": 545.5,
+        "vertices": 4,
+        "circularity": 0.7494,
+        "aspect_ratio": 0.999,
+        "center": [
+            111,
+            118
+        ],
+        "color_rgb": [
+            255,
+            128,
+            17
+        ]
+    },
+    {
+        "id": "square_001",
+        "split": "development",
+        "source": "synthetic",
+        "actual_type": "square",
+        "original_file": "shapes/square_001.png",
+        "mask_file": "masks/square_001.png",
+        "cutout_file": "cutouts/square_001.png",
+        "iou": 0.9868281471004243,
+        "predicted_type": "square",
+        "bounding_box": [
+            76,
+            25,
+            147,
+            147
+        ],
+        "width": 147,
+        "height": 147,
+        "area": 11137.0,
+        "perimeter": 445.75,
+        "vertices": 4,
+        "circularity": 0.7043,
+        "aspect_ratio": 0.9972,
+        "center": [
+            148,
+            98
+        ],
+        "color_rgb": [
+            227,
+            121,
+            195
+        ]
+    },
+    {
+        "id": "triangle_024",
+        "split": "development",
+        "source": "synthetic",
+        "actual_type": "triangle",
+        "original_file": "shapes/triangle_024.png",
+        "mask_file": "masks/triangle_024.png",
+        "cutout_file": "cutouts/triangle_024.png",
+        "iou": 0.986058717402001,
+        "predicted_type": "triangle",
+        "bounding_box": [
+            55,
+            21,
+            166,
+            153
+        ],
+        "width": 166,
+        "height": 153,
+        "area": 11967.5,
+        "perimeter": 526.8,
+        "vertices": 3,
+        "circularity": 0.5419,
+        "aspect_ratio": 0.8677,
+        "center": [
+            142,
+            116
+        ],
+        "color_rgb": [
+            255,
+            129,
+            18
+        ]
+    },
+    {
+        "id": "triangle_003",
+        "split": "development",
+        "source": "synthetic",
+        "actual_type": "triangle",
+        "original_file": "shapes/triangle_003.png",
+        "mask_file": "masks/triangle_003.png",
+        "cutout_file": "cutouts/triangle_003.png",
+        "iou": 0.9778994322789943,
+        "predicted_type": "triangle",
+        "bounding_box": [
+            98,
+            41,
+            104,
+            98
+        ],
+        "width": 104,
+        "height": 98,
+        "area": 4789.5,
+        "perimeter": 331.46,
+        "vertices": 3,
+        "circularity": 0.5478,
+        "aspect_ratio": 0.8676,
+        "center": [
+            145,
+            77
+        ],
+        "color_rgb": [
+            255,
+            130,
+            20
+        ]
+    },
+    {
+        "id": "triangle_013",
+        "split": "development",
+        "source": "synthetic",
+        "actual_type": "triangle",
+        "original_file": "shapes/triangle_013.png",
+        "mask_file": "masks/triangle_013.png",
+        "cutout_file": "cutouts/triangle_013.png",
+        "iou": 0.9740721008701829,
+        "predicted_type": "triangle",
+        "bounding_box": [
+            24,
+            41,
+            129,
+            89
+        ],
+        "width": 129,
+        "height": 89,
+        "area": 5465.5,
+        "perimeter": 371.66,
+        "vertices": 3,
+        "circularity": 0.4972,
+        "aspect_ratio": 0.6451,
+        "center": [
+            71,
+            91
+        ],
+        "color_rgb": [
+            37,
+            37,
+            37
+        ]
+    },
+    {
+        "id": "triangle_017",
+        "split": "development",
+        "source": "synthetic",
+        "actual_type": "triangle",
+        "original_file": "shapes/triangle_017.png",
+        "mask_file": "masks/triangle_017.png",
+        "cutout_file": "cutouts/triangle_017.png",
+        "iou": 0.9771416364024781,
+        "predicted_type": "triangle",
+        "bounding_box": [
+            90,
+            92,
+            132,
+            71
+        ],
+        "width": 132,
+        "height": 71,
+        "area": 4516.5,
+        "perimeter": 358.07,
+        "vertices": 3,
+        "circularity": 0.4427,
+        "aspect_ratio": 0.4285,
+        "center": [
+            175,
+            117
+        ],
+        "color_rgb": [
+            231,
+            182,
+            7
+        ]
+    },
+    {
+        "id": "triangle_015",
+        "split": "development",
+        "source": "synthetic",
+        "actual_type": "triangle",
+        "original_file": "shapes/triangle_015.png",
+        "mask_file": "masks/triangle_015.png",
+        "cutout_file": "cutouts/triangle_015.png",
+        "iou": 0.9690604598353676,
+        "predicted_type": "triangle",
+        "bounding_box": [
+            123,
+            131,
+            79,
+            89
+        ],
+        "width": 79,
+        "height": 89,
+        "area": 3401.5,
+        "perimeter": 278.69,
+        "vertices": 3,
+        "circularity": 0.5503,
+        "aspect_ratio": 0.8678,
+        "center": [
+            173,
+            176
+        ],
+        "color_rgb": [
+            215,
+            47,
+            48
+        ]
+    },
+    {
+        "id": "triangle_023",
+        "split": "development",
+        "source": "synthetic",
+        "actual_type": "triangle",
+        "original_file": "shapes/triangle_023.png",
+        "mask_file": "masks/triangle_023.png",
+        "cutout_file": "cutouts/triangle_023.png",
+        "iou": 0.9833346882367288,
+        "predicted_type": "triangle",
+        "bounding_box": [
+            46,
+            57,
+            168,
+            156
+        ],
+        "width": 168,
+        "height": 156,
+        "area": 12066.5,
+        "perimeter": 540.32,
+        "vertices": 3,
+        "circularity": 0.5194,
+        "aspect_ratio": 0.8533,
+        "center": [
+            153,
+            156
+        ],
+        "color_rgb": [
+            34,
+            34,
+            34
+        ]
+    },
+    {
+        "id": "triangle_008",
+        "split": "development",
+        "source": "synthetic",
+        "actual_type": "triangle",
+        "original_file": "shapes/triangle_008.png",
+        "mask_file": "masks/triangle_008.png",
+        "cutout_file": "cutouts/triangle_008.png",
+        "iou": 0.9750874125874126,
+        "predicted_type": "triangle",
+        "bounding_box": [
+            123,
+            81,
+            107,
+            99
+        ],
+        "width": 107,
+        "height": 99,
+        "area": 4429.5,
+        "perimeter": 339.46,
+        "vertices": 3,
+        "circularity": 0.483,
+        "aspect_ratio": 0.8859,
+        "center": [
+            187,
+            119
+        ],
+        "color_rgb": [
+            37,
+            123,
+            182
+        ]
+    },
+    {
+        "id": "triangle_021",
+        "split": "development",
+        "source": "synthetic",
+        "actual_type": "triangle",
+        "original_file": "shapes/triangle_021.png",
+        "mask_file": "masks/triangle_021.png",
+        "cutout_file": "cutouts/triangle_021.png",
+        "iou": 0.9762376237623762,
+        "predicted_type": "triangle",
+        "bounding_box": [
+            87,
+            65,
+            111,
+            121
+        ],
+        "width": 111,
+        "height": 121,
+        "area": 6399.5,
+        "perimeter": 383.26,
+        "vertices": 3,
+        "circularity": 0.5475,
+        "aspect_ratio": 0.8716,
+        "center": [
+            127,
+            128
+        ],
+        "color_rgb": [
+            36,
+            36,
+            36
+        ]
+    },
+    {
+        "id": "circle_022",
+        "split": "test",
+        "source": "synthetic",
+        "actual_type": "circle",
+        "original_file": "shapes/circle_022.png",
+        "mask_file": "masks/circle_022.png",
+        "cutout_file": "cutouts/circle_022.png",
+        "iou": 0.9924658569772716,
+        "predicted_type": "circle",
+        "bounding_box": [
+            21,
+            20,
+            224,
+            225
+        ],
+        "width": 224,
+        "height": 225,
+        "area": 39368.0,
+        "perimeter": 741.7,
+        "vertices": 8,
+        "circularity": 0.8993,
+        "aspect_ratio": 0.9955,
+        "center": [
+            132,
+            132
+        ],
+        "color_rgb": [
+            214,
+            41,
+            42
+        ]
+    },
+    {
+        "id": "circle_005",
+        "split": "test",
+        "source": "synthetic",
+        "actual_type": "circle",
+        "original_file": "shapes/circle_005.png",
+        "mask_file": "masks/circle_005.png",
+        "cutout_file": "cutouts/circle_005.png",
+        "iou": 0.9941221964423821,
+        "predicted_type": "circle",
+        "bounding_box": [
+            11,
+            15,
+            223,
+            222
+        ],
+        "width": 223,
+        "height": 222,
+        "area": 38476.0,
+        "perimeter": 733.7,
+        "vertices": 8,
+        "circularity": 0.8982,
+        "aspect_ratio": 1.0,
+        "center": [
+            122,
+            125
+        ],
+        "color_rgb": [
+            227,
+            120,
+            194
+        ]
+    },
+    {
+        "id": "circle_016",
+        "split": "test",
+        "source": "synthetic",
+        "actual_type": "circle",
+        "original_file": "shapes/circle_016.png",
+        "mask_file": "masks/circle_016.png",
+        "cutout_file": "cutouts/circle_016.png",
+        "iou": 0.9920040542823357,
+        "predicted_type": "circle",
+        "bounding_box": [
+            31,
+            19,
+            213,
+            212
+        ],
+        "width": 213,
+        "height": 212,
+        "area": 35217.5,
+        "perimeter": 701.31,
+        "vertices": 8,
+        "circularity": 0.8998,
+        "aspect_ratio": 0.9953,
+        "center": [
+            136,
+            124
+        ],
+        "color_rgb": [
+            141,
+            87,
+            77
+        ]
+    },
+    {
+        "id": "circle_017",
+        "split": "test",
+        "source": "synthetic",
+        "actual_type": "circle",
+        "original_file": "shapes/circle_017.png",
+        "mask_file": "masks/circle_017.png",
+        "cutout_file": "cutouts/circle_017.png",
+        "iou": 0.9933451213631249,
+        "predicted_type": "circle",
+        "bounding_box": [
+            13,
+            17,
+            199,
+            199
+        ],
+        "width": 199,
+        "height": 199,
+        "area": 30824.0,
+        "perimeter": 656.1,
+        "vertices": 8,
+        "circularity": 0.8998,
+        "aspect_ratio": 1.0,
+        "center": [
+            111,
+            115
+        ],
+        "color_rgb": [
+            255,
+            128,
+            16
+        ]
+    },
+    {
+        "id": "circle_023",
+        "split": "test",
+        "source": "synthetic",
+        "actual_type": "circle",
+        "original_file": "shapes/circle_023.png",
+        "mask_file": "masks/circle_023.png",
+        "cutout_file": "cutouts/circle_023.png",
+        "iou": 0.9918875402526629,
+        "predicted_type": "circle",
+        "bounding_box": [
+            15,
+            41,
+            202,
+            202
+        ],
+        "width": 202,
+        "height": 202,
+        "area": 32009.0,
+        "perimeter": 668.1,
+        "vertices": 8,
+        "circularity": 0.9012,
+        "aspect_ratio": 1.0,
+        "center": [
+            115,
+            141
+        ],
+        "color_rgb": [
+            214,
+            41,
+            42
+        ]
+    },
+    {
+        "id": "circle_002",
+        "split": "test",
+        "source": "synthetic",
+        "actual_type": "circle",
+        "original_file": "shapes/circle_002.png",
+        "mask_file": "masks/circle_002.png",
+        "cutout_file": "cutouts/circle_002.png",
+        "iou": 0.9920707532784385,
+        "predicted_type": "circle",
+        "bounding_box": [
+            21,
+            22,
+            224,
+            224
+        ],
+        "width": 224,
+        "height": 224,
+        "area": 39031.5,
+        "perimeter": 739.11,
+        "vertices": 8,
+        "circularity": 0.8979,
+        "aspect_ratio": 1.0,
+        "center": [
+            132,
+            133
+        ],
+        "color_rgb": [
+            32,
+            32,
+            32
+        ]
+    },
+    {
+        "id": "circle_020",
+        "split": "test",
+        "source": "synthetic",
+        "actual_type": "circle",
+        "original_file": "shapes/circle_020.png",
+        "mask_file": "masks/circle_020.png",
+        "cutout_file": "cutouts/circle_020.png",
+        "iou": 0.9936416835471529,
+        "predicted_type": "circle",
+        "bounding_box": [
+            14,
+            17,
+            212,
+            213
+        ],
+        "width": 212,
+        "height": 213,
+        "area": 35243.0,
+        "perimeter": 701.9,
+        "vertices": 8,
+        "circularity": 0.899,
+        "aspect_ratio": 0.9953,
+        "center": [
+            119,
+            122
+        ],
+        "color_rgb": [
+            46,
+            161,
+            46
+        ]
+    },
+    {
+        "id": "circle_019",
+        "split": "test",
+        "source": "synthetic",
+        "actual_type": "circle",
+        "original_file": "shapes/circle_019.png",
+        "mask_file": "masks/circle_019.png",
+        "cutout_file": "cutouts/circle_019.png",
+        "iou": 0.9935680068894989,
+        "predicted_type": "circle",
+        "bounding_box": [
+            18,
+            19,
+            218,
+            218
+        ],
+        "width": 218,
+        "height": 218,
+        "area": 36851.0,
+        "perimeter": 718.04,
+        "vertices": 8,
+        "circularity": 0.8982,
+        "aspect_ratio": 1.0,
+        "center": [
+            126,
+            127
+        ],
+        "color_rgb": [
+            111,
+            111,
+            111
+        ]
+    },
+    {
+        "id": "circle_004",
+        "split": "test",
+        "source": "synthetic",
+        "actual_type": "circle",
+        "original_file": "shapes/circle_004.png",
+        "mask_file": "masks/circle_004.png",
+        "cutout_file": "cutouts/circle_004.png",
+        "iou": 0.9920462077454787,
+        "predicted_type": "circle",
+        "bounding_box": [
+            76,
+            61,
+            164,
+            164
+        ],
+        "width": 164,
+        "height": 164,
+        "area": 20890.5,
+        "perimeter": 540.11,
+        "vertices": 8,
+        "circularity": 0.8999,
+        "aspect_ratio": 0.9957,
+        "center": [
+            157,
+            142
+        ],
+        "color_rgb": [
+            46,
+            161,
+            46
+        ]
+    },
+    {
+        "id": "circle_015",
+        "split": "test",
+        "source": "synthetic",
+        "actual_type": "circle",
+        "original_file": "shapes/circle_015.png",
+        "mask_file": "masks/circle_015.png",
+        "cutout_file": "cutouts/circle_015.png",
+        "iou": 0.9923592240845867,
+        "predicted_type": "circle",
+        "bounding_box": [
+            23,
+            29,
+            217,
+            217
+        ],
+        "width": 217,
+        "height": 217,
+        "area": 36861.0,
+        "perimeter": 717.55,
+        "vertices": 8,
+        "circularity": 0.8996,
+        "aspect_ratio": 1.0,
+        "center": [
+            130,
+            137
+        ],
+        "color_rgb": [
+            214,
+            41,
+            42
+        ]
+    },
+    {
+        "id": "circle_007",
+        "split": "test",
+        "source": "synthetic",
+        "actual_type": "circle",
+        "original_file": "shapes/circle_007.png",
+        "mask_file": "masks/circle_007.png",
+        "cutout_file": "cutouts/circle_007.png",
+        "iou": 0.9939655387377503,
+        "predicted_type": "circle",
+        "bounding_box": [
+            17,
+            16,
+            226,
+            226
+        ],
+        "width": 226,
+        "height": 226,
+        "area": 39784.0,
+        "perimeter": 745.35,
+        "vertices": 8,
+        "circularity": 0.8999,
+        "aspect_ratio": 1.0,
+        "center": [
+            129,
+            128
+        ],
+        "color_rgb": [
+            45,
+            161,
+            45
+        ]
+    },
+    {
+        "id": "circle_010",
+        "split": "test",
+        "source": "synthetic",
+        "actual_type": "circle",
+        "original_file": "shapes/circle_010.png",
+        "mask_file": "masks/circle_010.png",
+        "cutout_file": "cutouts/circle_010.png",
+        "iou": 0.9917315175097277,
+        "predicted_type": "circle",
+        "bounding_box": [
+            81,
+            63,
+            145,
+            144
+        ],
+        "width": 145,
+        "height": 144,
+        "area": 16244.0,
+        "perimeter": 475.59,
+        "vertices": 8,
+        "circularity": 0.9025,
+        "aspect_ratio": 0.9931,
+        "center": [
+            153,
+            134
+        ],
+        "color_rgb": [
+            46,
+            161,
+            46
+        ]
+    },
+    {
+        "id": "circle_003",
+        "split": "test",
+        "source": "synthetic",
+        "actual_type": "circle",
+        "original_file": "shapes/circle_003.png",
+        "mask_file": "masks/circle_003.png",
+        "cutout_file": "cutouts/circle_003.png",
+        "iou": 0.9937127371273713,
+        "predicted_type": "circle",
+        "bounding_box": [
+            15,
+            11,
+            217,
+            216
+        ],
+        "width": 217,
+        "height": 216,
+        "area": 36594.0,
+        "perimeter": 714.38,
+        "vertices": 8,
+        "circularity": 0.9011,
+        "aspect_ratio": 0.9954,
+        "center": [
+            123,
+            118
+        ],
+        "color_rgb": [
+            230,
+            181,
+            2
+        ]
+    },
+    {
+        "id": "circle_009",
+        "split": "test",
+        "source": "synthetic",
+        "actual_type": "circle",
+        "original_file": "shapes/circle_009.png",
+        "mask_file": "masks/circle_009.png",
+        "cutout_file": "cutouts/circle_009.png",
+        "iou": 0.9936797326040717,
+        "predicted_type": "circle",
+        "bounding_box": [
+            12,
+            33,
+            205,
+            204
+        ],
+        "width": 205,
+        "height": 204,
+        "area": 32621.0,
+        "perimeter": 674.58,
+        "vertices": 8,
+        "circularity": 0.9008,
+        "aspect_ratio": 0.9951,
+        "center": [
+            113,
+            134
+        ],
+        "color_rgb": [
+            111,
+            111,
+            111
+        ]
+    },
+    {
+        "id": "circle_001",
+        "split": "test",
+        "source": "synthetic",
+        "actual_type": "circle",
+        "original_file": "shapes/circle_001.png",
+        "mask_file": "masks/circle_001.png",
+        "cutout_file": "cutouts/circle_001.png",
+        "iou": 0.991342394339974,
+        "predicted_type": "circle",
+        "bounding_box": [
+            34,
+            17,
+            203,
+            202
+        ],
+        "width": 203,
+        "height": 202,
+        "area": 31939.5,
+        "perimeter": 668.34,
+        "vertices": 8,
+        "circularity": 0.8986,
+        "aspect_ratio": 0.995,
+        "center": [
+            135,
+            117
+        ],
+        "color_rgb": [
+            32,
+            32,
+            32
+        ]
+    },
+    {
+        "id": "circle_012",
+        "split": "test",
+        "source": "synthetic",
+        "actual_type": "circle",
+        "original_file": "shapes/circle_012.png",
+        "mask_file": "masks/circle_012.png",
+        "cutout_file": "cutouts/circle_012.png",
+        "iou": 0.9907552083333333,
+        "predicted_type": "circle",
+        "bounding_box": [
+            49,
+            80,
+            140,
+            140
+        ],
+        "width": 140,
+        "height": 140,
+        "area": 15163.0,
+        "perimeter": 459.93,
+        "vertices": 8,
+        "circularity": 0.9008,
+        "aspect_ratio": 1.0,
+        "center": [
+            118,
+            149
+        ],
+        "color_rgb": [
+            46,
+            161,
+            46
+        ]
+    },
+    {
+        "id": "polygon_012",
+        "split": "test",
+        "source": "synthetic",
+        "actual_type": "polygon",
+        "original_file": "shapes/polygon_012.png",
+        "mask_file": "masks/polygon_012.png",
+        "cutout_file": "cutouts/polygon_012.png",
+        "iou": 0.9892423685178374,
+        "predicted_type": "polygon",
+        "bounding_box": [
+            91,
+            108,
+            128,
+            122
+        ],
+        "width": 128,
+        "height": 122,
+        "area": 10697.0,
+        "perimeter": 413.99,
+        "vertices": 5,
+        "circularity": 0.7843,
+        "aspect_ratio": 0.9528,
+        "center": [
+            154,
+            174
+        ],
+        "color_rgb": [
+            34,
+            121,
+            181
+        ]
+    },
+    {
+        "id": "polygon_007",
+        "split": "test",
+        "source": "synthetic",
+        "actual_type": "polygon",
+        "original_file": "shapes/polygon_007.png",
+        "mask_file": "masks/polygon_007.png",
+        "cutout_file": "cutouts/polygon_007.png",
+        "iou": 0.9905171943975148,
+        "predicted_type": "polygon",
+        "bounding_box": [
+            19,
+            26,
+            155,
+            166
+        ],
+        "width": 155,
+        "height": 166,
+        "area": 18121.5,
+        "perimeter": 529.63,
+        "vertices": 6,
+        "circularity": 0.8118,
+        "aspect_ratio": 0.8749,
+        "center": [
+            96,
+            108
+        ],
+        "color_rgb": [
+            227,
+            120,
+            195
+        ]
+    },
+    {
+        "id": "polygon_017",
+        "split": "test",
+        "source": "synthetic",
+        "actual_type": "polygon",
+        "original_file": "shapes/polygon_017.png",
+        "mask_file": "masks/polygon_017.png",
+        "cutout_file": "cutouts/polygon_017.png",
+        "iou": 0.9932647472429872,
+        "predicted_type": "polygon",
+        "bounding_box": [
+            34,
+            52,
+            203,
+            178
+        ],
+        "width": 203,
+        "height": 178,
+        "area": 26744.0,
+        "perimeter": 638.5,
+        "vertices": 6,
+        "circularity": 0.8244,
+        "aspect_ratio": 0.8735,
+        "center": [
+            135,
+            140
+        ],
+        "color_rgb": [
+            230,
+            181,
+            2
+        ]
+    },
+    {
+        "id": "polygon_001",
+        "split": "test",
+        "source": "synthetic",
+        "actual_type": "polygon",
+        "original_file": "shapes/polygon_001.png",
+        "mask_file": "masks/polygon_001.png",
+        "cutout_file": "cutouts/polygon_001.png",
+        "iou": 0.9888377886365813,
+        "predicted_type": "polygon",
+        "bounding_box": [
+            58,
+            46,
+            170,
+            175
+        ],
+        "width": 170,
+        "height": 175,
+        "area": 20634.5,
+        "perimeter": 563.57,
+        "vertices": 6,
+        "circularity": 0.8164,
+        "aspect_ratio": 0.8728,
+        "center": [
+            142,
+            133
+        ],
+        "color_rgb": [
+            214,
+            42,
+            43
+        ]
+    },
+    {
+        "id": "polygon_010",
+        "split": "test",
+        "source": "synthetic",
+        "actual_type": "polygon",
+        "original_file": "shapes/polygon_010.png",
+        "mask_file": "masks/polygon_010.png",
+        "cutout_file": "cutouts/polygon_010.png",
+        "iou": 0.9915656078217447,
+        "predicted_type": "polygon",
+        "bounding_box": [
+            39,
+            29,
+            190,
+            184
+        ],
+        "width": 190,
+        "height": 184,
+        "area": 23566.0,
+        "perimeter": 617.47,
+        "vertices": 5,
+        "circularity": 0.7767,
+        "aspect_ratio": 0.9552,
+        "center": [
+            131,
+            112
+        ],
+        "color_rgb": [
+            227,
+            120,
+            195
+        ]
+    },
+    {
+        "id": "polygon_020",
+        "split": "test",
+        "source": "synthetic",
+        "actual_type": "polygon",
+        "original_file": "shapes/polygon_020.png",
+        "mask_file": "masks/polygon_020.png",
+        "cutout_file": "cutouts/polygon_020.png",
+        "iou": 0.9913635019225081,
+        "predicted_type": "polygon",
+        "bounding_box": [
+            36,
+            78,
+            159,
+            152
+        ],
+        "width": 159,
+        "height": 152,
+        "area": 16682.0,
+        "perimeter": 516.07,
+        "vertices": 5,
+        "circularity": 0.7871,
+        "aspect_ratio": 0.9557,
+        "center": [
+            115,
+            161
+        ],
+        "color_rgb": [
+            230,
+            181,
+            3
+        ]
+    },
+    {
+        "id": "polygon_008",
+        "split": "test",
+        "source": "synthetic",
+        "actual_type": "polygon",
+        "original_file": "shapes/polygon_008.png",
+        "mask_file": "masks/polygon_008.png",
+        "cutout_file": "cutouts/polygon_008.png",
+        "iou": 0.9915549518691312,
+        "predicted_type": "polygon",
+        "bounding_box": [
+            55,
+            70,
+            160,
+            152
+        ],
+        "width": 160,
+        "height": 152,
+        "area": 16709.0,
+        "perimeter": 518.07,
+        "vertices": 5,
+        "circularity": 0.7823,
+        "aspect_ratio": 0.9497,
+        "center": [
+            134,
+            153
+        ],
+        "color_rgb": [
+            255,
+            128,
+            16
+        ]
+    },
+    {
+        "id": "polygon_014",
+        "split": "test",
+        "source": "synthetic",
+        "actual_type": "polygon",
+        "original_file": "shapes/polygon_014.png",
+        "mask_file": "masks/polygon_014.png",
+        "cutout_file": "cutouts/polygon_014.png",
+        "iou": 0.9878209521801022,
+        "predicted_type": "polygon",
+        "bounding_box": [
+            36,
+            71,
+            169,
+            165
+        ],
+        "width": 169,
+        "height": 165,
+        "area": 18731.0,
+        "perimeter": 550.36,
+        "vertices": 5,
+        "circularity": 0.7771,
+        "aspect_ratio": 0.9518,
+        "center": [
+            117,
+            147
+        ],
+        "color_rgb": [
+            33,
+            33,
+            33
+        ]
+    },
+    {
+        "id": "polygon_019",
+        "split": "test",
+        "source": "synthetic",
+        "actual_type": "polygon",
+        "original_file": "shapes/polygon_019.png",
+        "mask_file": "masks/polygon_019.png",
+        "cutout_file": "cutouts/polygon_019.png",
+        "iou": 0.9875265768958186,
+        "predicted_type": "polygon",
+        "bounding_box": [
+            51,
+            21,
+            128,
+            147
+        ],
+        "width": 128,
+        "height": 147,
+        "area": 13909.0,
+        "perimeter": 460.48,
+        "vertices": 6,
+        "circularity": 0.8243,
+        "aspect_ratio": 0.8699,
+        "center": [
+            114,
+            94
+        ],
+        "color_rgb": [
+            34,
+            121,
+            181
+        ]
+    },
+    {
+        "id": "polygon_006",
+        "split": "test",
+        "source": "synthetic",
+        "actual_type": "polygon",
+        "original_file": "shapes/polygon_006.png",
+        "mask_file": "masks/polygon_006.png",
+        "cutout_file": "cutouts/polygon_006.png",
+        "iou": 0.9875533862111043,
+        "predicted_type": "polygon",
+        "bounding_box": [
+            84,
+            85,
+            112,
+            106
+        ],
+        "width": 112,
+        "height": 106,
+        "area": 8039.0,
+        "perimeter": 360.53,
+        "vertices": 5,
+        "circularity": 0.7772,
+        "aspect_ratio": 0.9459,
+        "center": [
+            139,
+            143
+        ],
+        "color_rgb": [
+            255,
+            129,
+            17
+        ]
+    },
+    {
+        "id": "polygon_011",
+        "split": "test",
+        "source": "synthetic",
+        "actual_type": "polygon",
+        "original_file": "shapes/polygon_011.png",
+        "mask_file": "masks/polygon_011.png",
+        "cutout_file": "cutouts/polygon_011.png",
+        "iou": 0.9919316149853897,
+        "predicted_type": "polygon",
+        "bounding_box": [
+            51,
+            38,
+            187,
+            166
+        ],
+        "width": 187,
+        "height": 166,
+        "area": 22672.5,
+        "perimeter": 590.11,
+        "vertices": 6,
+        "circularity": 0.8182,
+        "aspect_ratio": 0.8732,
+        "center": [
+            143,
+            120
+        ],
+        "color_rgb": [
+            46,
+            161,
+            46
+        ]
+    },
+    {
+        "id": "polygon_018",
+        "split": "test",
+        "source": "synthetic",
+        "actual_type": "polygon",
+        "original_file": "shapes/polygon_018.png",
+        "mask_file": "masks/polygon_018.png",
+        "cutout_file": "cutouts/polygon_018.png",
+        "iou": 0.9879695105151989,
+        "predicted_type": "polygon",
+        "bounding_box": [
+            20,
+            69,
+            123,
+            128
+        ],
+        "width": 123,
+        "height": 128,
+        "area": 10710.0,
+        "perimeter": 414.82,
+        "vertices": 5,
+        "circularity": 0.7821,
+        "aspect_ratio": 0.9532,
+        "center": [
+            86,
+            132
+        ],
+        "color_rgb": [
+            230,
+            181,
+            4
+        ]
+    },
+    {
+        "id": "polygon_002",
+        "split": "test",
+        "source": "synthetic",
+        "actual_type": "polygon",
+        "original_file": "shapes/polygon_002.png",
+        "mask_file": "masks/polygon_002.png",
+        "cutout_file": "cutouts/polygon_002.png",
+        "iou": 0.9902981029810298,
+        "predicted_type": "polygon",
+        "bounding_box": [
+            56,
+            41,
+            166,
+            164
+        ],
+        "width": 166,
+        "height": 164,
+        "area": 18218.0,
+        "perimeter": 542.36,
+        "vertices": 5,
+        "circularity": 0.7783,
+        "aspect_ratio": 0.9541,
+        "center": [
+            135,
+            117
+        ],
+        "color_rgb": [
+            230,
+            181,
+            3
+        ]
+    },
+    {
+        "id": "polygon_004",
+        "split": "test",
+        "source": "synthetic",
+        "actual_type": "polygon",
+        "original_file": "shapes/polygon_004.png",
+        "mask_file": "masks/polygon_004.png",
+        "cutout_file": "cutouts/polygon_004.png",
+        "iou": 0.9908211849015854,
+        "predicted_type": "polygon",
+        "bounding_box": [
+            23,
+            36,
+            171,
+            175
+        ],
+        "width": 171,
+        "height": 175,
+        "area": 20128.5,
+        "perimeter": 570.26,
+        "vertices": 5,
+        "circularity": 0.7778,
+        "aspect_ratio": 0.9524,
+        "center": [
+            113,
+            125
+        ],
+        "color_rgb": [
+            227,
+            120,
+            195
+        ]
+    },
+    {
+        "id": "polygon_005",
+        "split": "test",
+        "source": "synthetic",
+        "actual_type": "polygon",
+        "original_file": "shapes/polygon_005.png",
+        "mask_file": "masks/polygon_005.png",
+        "cutout_file": "cutouts/polygon_005.png",
+        "iou": 0.9902927660453349,
+        "predicted_type": "polygon",
+        "bounding_box": [
+            57,
+            23,
+            166,
+            166
+        ],
+        "width": 166,
+        "height": 166,
+        "area": 19139.0,
+        "perimeter": 539.33,
+        "vertices": 6,
+        "circularity": 0.8268,
+        "aspect_ratio": 0.877,
+        "center": [
+            139,
+            105
+        ],
+        "color_rgb": [
+            255,
+            128,
+            16
+        ]
+    },
+    {
+        "id": "polygon_016",
+        "split": "test",
+        "source": "synthetic",
+        "actual_type": "polygon",
+        "original_file": "shapes/polygon_016.png",
+        "mask_file": "masks/polygon_016.png",
+        "cutout_file": "cutouts/polygon_016.png",
+        "iou": 0.9912947860350041,
+        "predicted_type": "polygon",
+        "bounding_box": [
+            27,
+            15,
+            181,
+            178
+        ],
+        "width": 181,
+        "height": 178,
+        "area": 21574.5,
+        "perimeter": 589.23,
+        "vertices": 5,
+        "circularity": 0.7809,
+        "aspect_ratio": 0.9597,
+        "center": [
+            112,
+            108
+        ],
+        "color_rgb": [
+            111,
+            111,
+            111
+        ]
+    },
+    {
+        "id": "rectangle_015",
+        "split": "test",
+        "source": "synthetic",
+        "actual_type": "rectangle",
+        "original_file": "shapes/rectangle_015.png",
+        "mask_file": "masks/rectangle_015.png",
+        "cutout_file": "cutouts/rectangle_015.png",
+        "iou": 0.9865155807365439,
+        "predicted_type": "rectangle",
+        "bounding_box": [
+            122,
+            73,
+            79,
+            138
+        ],
+        "width": 79,
+        "height": 138,
+        "area": 8628.0,
+        "perimeter": 407.74,
+        "vertices": 4,
+        "circularity": 0.6522,
+        "aspect_ratio": 0.5045,
+        "center": [
+            161,
+            141
+        ],
+        "color_rgb": [
+            227,
+            121,
+            195
+        ]
+    },
+    {
+        "id": "rectangle_003",
+        "split": "test",
+        "source": "synthetic",
+        "actual_type": "rectangle",
+        "original_file": "shapes/rectangle_003.png",
+        "mask_file": "masks/rectangle_003.png",
+        "cutout_file": "cutouts/rectangle_003.png",
+        "iou": 0.9755631920580374,
+        "predicted_type": "rectangle",
+        "bounding_box": [
+            29,
+            55,
+            128,
+            132
+        ],
+        "width": 128,
+        "height": 132,
+        "area": 7719.5,
+        "perimeter": 373.65,
+        "vertices": 4,
+        "circularity": 0.6948,
+        "aspect_ratio": 0.5596,
+        "center": [
+            92,
+            120
+        ],
+        "color_rgb": [
+            215,
+            44,
+            45
+        ]
+    },
+    {
+        "id": "rectangle_011",
+        "split": "test",
+        "source": "synthetic",
+        "actual_type": "rectangle",
+        "original_file": "shapes/rectangle_011.png",
+        "mask_file": "masks/rectangle_011.png",
+        "cutout_file": "cutouts/rectangle_011.png",
+        "iou": 0.9844080338266384,
+        "predicted_type": "rectangle",
+        "bounding_box": [
+            18,
+            75,
+            189,
+            132
+        ],
+        "width": 189,
+        "height": 132,
+        "area": 11133.5,
+        "perimeter": 519.09,
+        "vertices": 4,
+        "circularity": 0.5192,
+        "aspect_ratio": 0.3541,
+        "center": [
+            112,
+            140
+        ],
+        "color_rgb": [
+            113,
+            113,
+            113
+        ]
+    },
+    {
+        "id": "rectangle_009",
+        "split": "test",
+        "source": "synthetic",
+        "actual_type": "rectangle",
+        "original_file": "shapes/rectangle_009.png",
+        "mask_file": "masks/rectangle_009.png",
+        "cutout_file": "cutouts/rectangle_009.png",
+        "iou": 0.9767898808792829,
+        "predicted_type": "rectangle",
+        "bounding_box": [
+            25,
+            61,
+            158,
+            100
+        ],
+        "width": 158,
+        "height": 100,
+        "area": 7951.0,
+        "perimeter": 435.85,
+        "vertices": 4,
+        "circularity": 0.526,
+        "aspect_ratio": 0.3683,
+        "center": [
+            103,
+            110
+        ],
+        "color_rgb": [
+            143,
+            90,
+            79
+        ]
+    },
+    {
+        "id": "rectangle_005",
+        "split": "test",
+        "source": "synthetic",
+        "actual_type": "rectangle",
+        "original_file": "shapes/rectangle_005.png",
+        "mask_file": "masks/rectangle_005.png",
+        "cutout_file": "cutouts/rectangle_005.png",
+        "iou": 0.992183709773058,
+        "predicted_type": "rectangle",
+        "bounding_box": [
+            33,
+            78,
+            188,
+            107
+        ],
+        "width": 188,
+        "height": 107,
+        "area": 18268.0,
+        "perimeter": 573.11,
+        "vertices": 4,
+        "circularity": 0.6989,
+        "aspect_ratio": 0.5425,
+        "center": [
+            126,
+            131
+        ],
+        "color_rgb": [
+            255,
+            128,
+            17
+        ]
+    },
+    {
+        "id": "rectangle_023",
+        "split": "test",
+        "source": "synthetic",
+        "actual_type": "rectangle",
+        "original_file": "shapes/rectangle_023.png",
+        "mask_file": "masks/rectangle_023.png",
+        "cutout_file": "cutouts/rectangle_023.png",
+        "iou": 0.9891453987080377,
+        "predicted_type": "rectangle",
+        "bounding_box": [
+            47,
+            19,
+            168,
+            206
+        ],
+        "width": 168,
+        "height": 206,
+        "area": 18626.0,
+        "perimeter": 611.61,
+        "vertices": 4,
+        "circularity": 0.6257,
+        "aspect_ratio": 0.5915,
+        "center": [
+            130,
+            121
+        ],
+        "color_rgb": [
+            230,
+            181,
+            3
+        ]
+    },
+    {
+        "id": "rectangle_008",
+        "split": "test",
+        "source": "synthetic",
+        "actual_type": "rectangle",
+        "original_file": "shapes/rectangle_008.png",
+        "mask_file": "masks/rectangle_008.png",
+        "cutout_file": "cutouts/rectangle_008.png",
+        "iou": 0.9880346075964902,
+        "predicted_type": "rectangle",
+        "bounding_box": [
+            35,
+            39,
+            182,
+            202
+        ],
+        "width": 182,
+        "height": 202,
+        "area": 16078.5,
+        "perimeter": 571.28,
+        "vertices": 4,
+        "circularity": 0.6191,
+        "aspect_ratio": 0.4552,
+        "center": [
+            125,
+            139
+        ],
+        "color_rgb": [
+            34,
+            121,
+            181
+        ]
+    },
+    {
+        "id": "rectangle_020",
+        "split": "test",
+        "source": "synthetic",
+        "actual_type": "rectangle",
+        "original_file": "shapes/rectangle_020.png",
+        "mask_file": "masks/rectangle_020.png",
+        "cutout_file": "cutouts/rectangle_020.png",
+        "iou": 0.9796923076923076,
+        "predicted_type": "rectangle",
+        "bounding_box": [
+            96,
+            148,
+            130,
+            50
+        ],
+        "width": 130,
+        "height": 50,
+        "area": 6321.0,
+        "perimeter": 356.0,
+        "vertices": 4,
+        "circularity": 0.6268,
+        "aspect_ratio": 0.3798,
+        "center": [
+            160,
+            172
+        ],
+        "color_rgb": [
+            50,
+            163,
+            50
+        ]
+    },
+    {
+        "id": "rectangle_021",
+        "split": "test",
+        "source": "synthetic",
+        "actual_type": "rectangle",
+        "original_file": "shapes/rectangle_021.png",
+        "mask_file": "masks/rectangle_021.png",
+        "cutout_file": "cutouts/rectangle_021.png",
+        "iou": 0.9921033740129217,
+        "predicted_type": "rectangle",
+        "bounding_box": [
+            90,
+            23,
+            84,
+            204
+        ],
+        "width": 84,
+        "height": 204,
+        "area": 16431.5,
+        "perimeter": 569.07,
+        "vertices": 4,
+        "circularity": 0.6376,
+        "aspect_ratio": 0.4022,
+        "center": [
+            131,
+            124
+        ],
+        "color_rgb": [
+            255,
+            129,
+            17
+        ]
+    },
+    {
+        "id": "rectangle_014",
+        "split": "test",
+        "source": "synthetic",
+        "actual_type": "rectangle",
+        "original_file": "shapes/rectangle_014.png",
+        "mask_file": "masks/rectangle_014.png",
+        "cutout_file": "cutouts/rectangle_014.png",
+        "iou": 0.9824863006339315,
+        "predicted_type": "rectangle",
+        "bounding_box": [
+            79,
+            16,
+            94,
+            155
+        ],
+        "width": 94,
+        "height": 155,
+        "area": 9103.5,
+        "perimeter": 441.87,
+        "vertices": 4,
+        "circularity": 0.5859,
+        "aspect_ratio": 0.4441,
+        "center": [
+            125,
+            92
+        ],
+        "color_rgb": [
+            142,
+            89,
+            79
+        ]
+    },
+    {
+        "id": "rectangle_007",
+        "split": "test",
+        "source": "synthetic",
+        "actual_type": "rectangle",
+        "original_file": "shapes/rectangle_007.png",
+        "mask_file": "masks/rectangle_007.png",
+        "cutout_file": "cutouts/rectangle_007.png",
+        "iou": 0.9672131147540983,
+        "predicted_type": "rectangle",
+        "bounding_box": [
+            31,
+            87,
+            99,
+            61
+        ],
+        "width": 99,
+        "height": 61,
+        "area": 5880.0,
+        "perimeter": 316.0,
+        "vertices": 4,
+        "circularity": 0.74,
+        "aspect_ratio": 0.6122,
+        "center": [
+            80,
+            117
+        ],
+        "color_rgb": [
+            37,
+            123,
+            182
+        ]
+    },
+    {
+        "id": "rectangle_016",
+        "split": "test",
+        "source": "synthetic",
+        "actual_type": "rectangle",
+        "original_file": "shapes/rectangle_016.png",
+        "mask_file": "masks/rectangle_016.png",
+        "cutout_file": "cutouts/rectangle_016.png",
+        "iou": 0.9998357963875205,
+        "predicted_type": "rectangle",
+        "bounding_box": [
+            61,
+            74,
+            174,
+            70
+        ],
+        "width": 174,
+        "height": 70,
+        "area": 11937.0,
+        "perimeter": 484.0,
+        "vertices": 4,
+        "circularity": 0.6403,
+        "aspect_ratio": 0.3988,
+        "center": [
+            147,
+            108
+        ],
+        "color_rgb": [
+            112,
+            112,
+            112
+        ]
+    },
+    {
+        "id": "rectangle_013",
+        "split": "test",
+        "source": "synthetic",
+        "actual_type": "rectangle",
+        "original_file": "shapes/rectangle_013.png",
+        "mask_file": "masks/rectangle_013.png",
+        "cutout_file": "cutouts/rectangle_013.png",
+        "iou": 0.9996895695364238,
+        "predicted_type": "rectangle",
+        "bounding_box": [
+            18,
+            79,
+            151,
+            64
+        ],
+        "width": 151,
+        "height": 64,
+        "area": 9450.0,
+        "perimeter": 426.0,
+        "vertices": 4,
+        "circularity": 0.6544,
+        "aspect_ratio": 0.42,
+        "center": [
+            93,
+            110
+        ],
+        "color_rgb": [
+            112,
+            112,
+            112
+        ]
+    },
+    {
+        "id": "rectangle_019",
+        "split": "test",
+        "source": "synthetic",
+        "actual_type": "rectangle",
+        "original_file": "shapes/rectangle_019.png",
+        "mask_file": "masks/rectangle_019.png",
+        "cutout_file": "cutouts/rectangle_019.png",
+        "iou": 0.9803921568627451,
+        "predicted_type": "rectangle",
+        "bounding_box": [
+            56,
+            84,
+            137,
+            51
+        ],
+        "width": 137,
+        "height": 51,
+        "area": 6800.0,
+        "perimeter": 372.0,
+        "vertices": 4,
+        "circularity": 0.6175,
+        "aspect_ratio": 0.3676,
+        "center": [
+            124,
+            109
+        ],
+        "color_rgb": [
+            142,
+            89,
+            78
+        ]
+    },
+    {
+        "id": "rectangle_024",
+        "split": "test",
+        "source": "synthetic",
+        "actual_type": "rectangle",
+        "original_file": "shapes/rectangle_024.png",
+        "mask_file": "masks/rectangle_024.png",
+        "cutout_file": "cutouts/rectangle_024.png",
+        "iou": 0.9878425577646427,
+        "predicted_type": "rectangle",
+        "bounding_box": [
+            48,
+            54,
+            193,
+            172
+        ],
+        "width": 193,
+        "height": 172,
+        "area": 14677.0,
+        "perimeter": 546.75,
+        "vertices": 4,
+        "circularity": 0.617,
+        "aspect_ratio": 0.4617,
+        "center": [
+            144,
+            139
+        ],
+        "color_rgb": [
+            230,
+            181,
+            3
+        ]
+    },
+    {
+        "id": "rectangle_017",
+        "split": "test",
+        "source": "synthetic",
+        "actual_type": "rectangle",
+        "original_file": "shapes/rectangle_017.png",
+        "mask_file": "masks/rectangle_017.png",
+        "cutout_file": "cutouts/rectangle_017.png",
+        "iou": 0.9730412805391744,
+        "predicted_type": "rectangle",
+        "bounding_box": [
+            22,
+            73,
+            106,
+            56
+        ],
+        "width": 106,
+        "height": 56,
+        "area": 5774.5,
+        "perimeter": 319.41,
+        "vertices": 4,
+        "circularity": 0.7112,
+        "aspect_ratio": 0.5238,
+        "center": [
+            74,
+            100
+        ],
+        "color_rgb": [
+            231,
+            182,
+            7
+        ]
+    },
+    {
+        "id": "square_003",
+        "split": "test",
+        "source": "synthetic",
+        "actual_type": "square",
+        "original_file": "shapes/square_003.png",
+        "mask_file": "masks/square_003.png",
+        "cutout_file": "cutouts/square_003.png",
+        "iou": 0.989318234882092,
+        "predicted_type": "square",
+        "bounding_box": [
+            23,
+            20,
+            181,
+            181
+        ],
+        "width": 181,
+        "height": 181,
+        "area": 16913.5,
+        "perimeter": 553.05,
+        "vertices": 4,
+        "circularity": 0.6949,
+        "aspect_ratio": 0.9994,
+        "center": [
+            112,
+            110
+        ],
+        "color_rgb": [
+            47,
+            161,
+            47
+        ]
+    },
+    {
+        "id": "square_017",
+        "split": "test",
+        "source": "synthetic",
+        "actual_type": "square",
+        "original_file": "shapes/square_017.png",
+        "mask_file": "masks/square_017.png",
+        "cutout_file": "cutouts/square_017.png",
+        "iou": 0.9869702665755298,
+        "predicted_type": "square",
+        "bounding_box": [
+            46,
+            54,
+            153,
+            153
+        ],
+        "width": 153,
+        "height": 153,
+        "area": 23103.5,
+        "perimeter": 607.41,
+        "vertices": 4,
+        "circularity": 0.7869,
+        "aspect_ratio": 1.0,
+        "center": [
+            122,
+            129
+        ],
+        "color_rgb": [
+            227,
+            121,
+            195
+        ]
+    },
+    {
+        "id": "square_018",
+        "split": "test",
+        "source": "synthetic",
+        "actual_type": "square",
+        "original_file": "shapes/square_018.png",
+        "mask_file": "masks/square_018.png",
+        "cutout_file": "cutouts/square_018.png",
+        "iou": 0.9898796021636712,
+        "predicted_type": "square",
+        "bounding_box": [
+            38,
+            15,
+            177,
+            177
+        ],
+        "width": 177,
+        "height": 177,
+        "area": 16963.0,
+        "perimeter": 559.9,
+        "vertices": 4,
+        "circularity": 0.68,
+        "aspect_ratio": 0.9986,
+        "center": [
+            125,
+            103
+        ],
+        "color_rgb": [
+            255,
+            129,
+            17
+        ]
+    },
+    {
+        "id": "square_002",
+        "split": "test",
+        "source": "synthetic",
+        "actual_type": "square",
+        "original_file": "shapes/square_002.png",
+        "mask_file": "masks/square_002.png",
+        "cutout_file": "cutouts/square_002.png",
+        "iou": 0.9801,
+        "predicted_type": "square",
+        "bounding_box": [
+            113,
+            52,
+            100,
+            100
+        ],
+        "width": 100,
+        "height": 100,
+        "area": 9801.0,
+        "perimeter": 396.0,
+        "vertices": 4,
+        "circularity": 0.7854,
+        "aspect_ratio": 1.0,
+        "center": [
+            162,
+            101
+        ],
+        "color_rgb": [
+            215,
+            43,
+            44
+        ]
+    },
+    {
+        "id": "square_007",
+        "split": "test",
+        "source": "synthetic",
+        "actual_type": "square",
+        "original_file": "shapes/square_007.png",
+        "mask_file": "masks/square_007.png",
+        "cutout_file": "cutouts/square_007.png",
+        "iou": 0.9891891891891892,
+        "predicted_type": "square",
+        "bounding_box": [
+            33,
+            42,
+            174,
+            174
+        ],
+        "width": 174,
+        "height": 174,
+        "area": 15700.5,
+        "perimeter": 530.91,
+        "vertices": 4,
+        "circularity": 0.7,
+        "aspect_ratio": 0.998,
+        "center": [
+            119,
+            128
+        ],
+        "color_rgb": [
+            149,
+            105,
+            190
+        ]
+    },
+    {
+        "id": "square_023",
+        "split": "test",
+        "source": "synthetic",
+        "actual_type": "square",
+        "original_file": "shapes/square_023.png",
+        "mask_file": "masks/square_023.png",
+        "cutout_file": "cutouts/square_023.png",
+        "iou": 0.9848008685217987,
+        "predicted_type": "square",
+        "bounding_box": [
+            16,
+            60,
+            185,
+            185
+        ],
+        "width": 185,
+        "height": 185,
+        "area": 17293.0,
+        "perimeter": 547.38,
+        "vertices": 4,
+        "circularity": 0.7253,
+        "aspect_ratio": 0.999,
+        "center": [
+            107,
+            152
+        ],
+        "color_rgb": [
+            142,
+            89,
+            78
+        ]
+    },
+    {
+        "id": "square_004",
+        "split": "test",
+        "source": "synthetic",
+        "actual_type": "square",
+        "original_file": "shapes/square_004.png",
+        "mask_file": "masks/square_004.png",
+        "cutout_file": "cutouts/square_004.png",
+        "iou": 0.9846491228070176,
+        "predicted_type": "square",
+        "bounding_box": [
+            17,
+            98,
+            119,
+            118
+        ],
+        "width": 119,
+        "height": 118,
+        "area": 7597.0,
+        "perimeter": 375.1,
+        "vertices": 4,
+        "circularity": 0.6785,
+        "aspect_ratio": 0.9976,
+        "center": [
+            75,
+            156
+        ],
+        "color_rgb": [
+            48,
+            162,
+            48
+        ]
+    },
+    {
+        "id": "square_014",
+        "split": "test",
+        "source": "synthetic",
+        "actual_type": "square",
+        "original_file": "shapes/square_014.png",
+        "mask_file": "masks/square_014.png",
+        "cutout_file": "cutouts/square_014.png",
+        "iou": 0.9997059111851779,
+        "predicted_type": "square",
+        "bounding_box": [
+            108,
+            54,
+            101,
+            101
+        ],
+        "width": 101,
+        "height": 101,
+        "area": 10000.0,
+        "perimeter": 400.0,
+        "vertices": 4,
+        "circularity": 0.7854,
+        "aspect_ratio": 1.0,
+        "center": [
+            158,
+            104
+        ],
+        "color_rgb": [
+            47,
+            161,
+            47
+        ]
+    },
+    {
+        "id": "square_022",
+        "split": "test",
+        "source": "synthetic",
+        "actual_type": "square",
+        "original_file": "shapes/square_022.png",
+        "mask_file": "masks/square_022.png",
+        "cutout_file": "cutouts/square_022.png",
+        "iou": 0.9873239436619718,
+        "predicted_type": "square",
+        "bounding_box": [
+            31,
+            29,
+            191,
+            191
+        ],
+        "width": 191,
+        "height": 191,
+        "area": 22435.0,
+        "perimeter": 647.53,
+        "vertices": 4,
+        "circularity": 0.6724,
+        "aspect_ratio": 0.998,
+        "center": [
+            125,
+            124
+        ],
+        "color_rgb": [
+            215,
+            42,
+            43
+        ]
+    },
+    {
+        "id": "square_005",
+        "split": "test",
+        "source": "synthetic",
+        "actual_type": "square",
+        "original_file": "shapes/square_005.png",
+        "mask_file": "masks/square_005.png",
+        "cutout_file": "cutouts/square_005.png",
+        "iou": 0.9918397626112759,
+        "predicted_type": "square",
+        "bounding_box": [
+            36,
+            42,
+            175,
+            174
+        ],
+        "width": 175,
+        "height": 174,
+        "area": 25295.0,
+        "perimeter": 657.68,
+        "vertices": 4,
+        "circularity": 0.7349,
+        "aspect_ratio": 0.9977,
+        "center": [
+            122,
+            128
+        ],
+        "color_rgb": [
+            214,
+            41,
+            42
+        ]
+    },
+    {
+        "id": "square_019",
+        "split": "test",
+        "source": "synthetic",
+        "actual_type": "square",
+        "original_file": "shapes/square_019.png",
+        "mask_file": "masks/square_019.png",
+        "cutout_file": "cutouts/square_019.png",
+        "iou": 0.9855913548128877,
+        "predicted_type": "square",
+        "bounding_box": [
+            47,
+            102,
+            141,
+            141
+        ],
+        "width": 141,
+        "height": 141,
+        "area": 9847.5,
+        "perimeter": 402.42,
+        "vertices": 4,
+        "circularity": 0.7641,
+        "aspect_ratio": 0.9984,
+        "center": [
+            117,
+            172
+        ],
+        "color_rgb": [
+            227,
+            121,
+            195
+        ]
+    },
+    {
+        "id": "square_008",
+        "split": "test",
+        "source": "synthetic",
+        "actual_type": "square",
+        "original_file": "shapes/square_008.png",
+        "mask_file": "masks/square_008.png",
+        "cutout_file": "cutouts/square_008.png",
+        "iou": 1.0,
+        "predicted_type": "square",
+        "bounding_box": [
+            49,
+            51,
+            159,
+            159
+        ],
+        "width": 159,
+        "height": 159,
+        "area": 24964.0,
+        "perimeter": 632.0,
+        "vertices": 4,
+        "circularity": 0.7854,
+        "aspect_ratio": 1.0,
+        "center": [
+            128,
+            130
+        ],
+        "color_rgb": [
+            230,
+            180,
+            1
+        ]
+    },
+    {
+        "id": "square_020",
+        "split": "test",
+        "source": "synthetic",
+        "actual_type": "square",
+        "original_file": "shapes/square_020.png",
+        "mask_file": "masks/square_020.png",
+        "cutout_file": "cutouts/square_020.png",
+        "iou": 0.9844665485761003,
+        "predicted_type": "square",
+        "bounding_box": [
+            80,
+            66,
+            115,
+            114
+        ],
+        "width": 115,
+        "height": 114,
+        "area": 7187.0,
+        "perimeter": 364.96,
+        "vertices": 4,
+        "circularity": 0.6781,
+        "aspect_ratio": 1.0,
+        "center": [
+            136,
+            122
+        ],
+        "color_rgb": [
+            228,
+            122,
+            195
+        ]
+    },
+    {
+        "id": "square_021",
+        "split": "test",
+        "source": "synthetic",
+        "actual_type": "square",
+        "original_file": "shapes/square_021.png",
+        "mask_file": "masks/square_021.png",
+        "cutout_file": "cutouts/square_021.png",
+        "iou": 0.9895139813581891,
+        "predicted_type": "square",
+        "bounding_box": [
+            13,
+            13,
+            185,
+            186
+        ],
+        "width": 185,
+        "height": 186,
+        "area": 17802.0,
+        "perimeter": 564.61,
+        "vertices": 4,
+        "circularity": 0.7018,
+        "aspect_ratio": 0.9996,
+        "center": [
+            104,
+            105
+        ],
+        "color_rgb": [
+            255,
+            128,
+            17
+        ]
+    },
+    {
+        "id": "square_009",
+        "split": "test",
+        "source": "synthetic",
+        "actual_type": "square",
+        "original_file": "shapes/square_009.png",
+        "mask_file": "masks/square_009.png",
+        "cutout_file": "cutouts/square_009.png",
+        "iou": 0.9872611464968153,
+        "predicted_type": "square",
+        "bounding_box": [
+            50,
+            53,
+            156,
+            157
+        ],
+        "width": 156,
+        "height": 157,
+        "area": 24180.0,
+        "perimeter": 622.0,
+        "vertices": 4,
+        "circularity": 0.7854,
+        "aspect_ratio": 0.9936,
+        "center": [
+            127,
+            131
+        ],
+        "color_rgb": [
+            227,
+            121,
+            195
+        ]
+    },
+    {
+        "id": "square_016",
+        "split": "test",
+        "source": "synthetic",
+        "actual_type": "square",
+        "original_file": "shapes/square_016.png",
+        "mask_file": "masks/square_016.png",
+        "cutout_file": "cutouts/square_016.png",
+        "iou": 0.9899477510222626,
+        "predicted_type": "square",
+        "bounding_box": [
+            28,
+            19,
+            180,
+            180
+        ],
+        "width": 180,
+        "height": 180,
+        "area": 17376.5,
+        "perimeter": 566.62,
+        "vertices": 4,
+        "circularity": 0.6801,
+        "aspect_ratio": 0.9995,
+        "center": [
+            117,
+            108
+        ],
+        "color_rgb": [
+            227,
+            121,
+            195
+        ]
+    },
+    {
+        "id": "triangle_010",
+        "split": "test",
+        "source": "synthetic",
+        "actual_type": "triangle",
+        "original_file": "shapes/triangle_010.png",
+        "mask_file": "masks/triangle_010.png",
+        "cutout_file": "cutouts/triangle_010.png",
+        "iou": 0.9767819248533267,
+        "predicted_type": "triangle",
+        "bounding_box": [
+            31,
+            86,
+            184,
+            93
+        ],
+        "width": 184,
+        "height": 93,
+        "area": 7823.0,
+        "perimeter": 446.9,
+        "vertices": 3,
+        "circularity": 0.4922,
+        "aspect_ratio": 0.4611,
+        "center": [
+            124,
+            122
+        ],
+        "color_rgb": [
+            215,
+            45,
+            46
+        ]
+    },
+    {
+        "id": "triangle_014",
+        "split": "test",
+        "source": "synthetic",
+        "actual_type": "triangle",
+        "original_file": "shapes/triangle_014.png",
+        "mask_file": "masks/triangle_014.png",
+        "cutout_file": "cutouts/triangle_014.png",
+        "iou": 0.9789683758059564,
+        "predicted_type": "triangle",
+        "bounding_box": [
+            55,
+            96,
+            162,
+            92
+        ],
+        "width": 162,
+        "height": 92,
+        "area": 6350.5,
+        "perimeter": 399.14,
+        "vertices": 3,
+        "circularity": 0.5009,
+        "aspect_ratio": 0.4772,
+        "center": [
+            140,
+            134
+        ],
+        "color_rgb": [
+            150,
+            106,
+            191
+        ]
+    },
+    {
+        "id": "triangle_002",
+        "split": "test",
+        "source": "synthetic",
+        "actual_type": "triangle",
+        "original_file": "shapes/triangle_002.png",
+        "mask_file": "masks/triangle_002.png",
+        "cutout_file": "cutouts/triangle_002.png",
+        "iou": 0.9705524458505719,
+        "predicted_type": "triangle",
+        "bounding_box": [
+            27,
+            120,
+            123,
+            69
+        ],
+        "width": 123,
+        "height": 69,
+        "area": 3955.5,
+        "perimeter": 336.07,
+        "vertices": 3,
+        "circularity": 0.4401,
+        "aspect_ratio": 0.5953,
+        "center": [
+            105,
+            146
+        ],
+        "color_rgb": [
+            215,
+            47,
+            48
+        ]
+    },
+    {
+        "id": "triangle_018",
+        "split": "test",
+        "source": "synthetic",
+        "actual_type": "triangle",
+        "original_file": "shapes/triangle_018.png",
+        "mask_file": "masks/triangle_018.png",
+        "cutout_file": "cutouts/triangle_018.png",
+        "iou": 0.9850343930098532,
+        "predicted_type": "triangle",
+        "bounding_box": [
+            72,
+            28,
+            156,
+            144
+        ],
+        "width": 156,
+        "height": 144,
+        "area": 10545.0,
+        "perimeter": 495.24,
+        "vertices": 3,
+        "circularity": 0.5403,
+        "aspect_ratio": 0.8679,
+        "center": [
+            144,
+            117
+        ],
+        "color_rgb": [
+            48,
+            162,
+            48
+        ]
+    },
+    {
+        "id": "triangle_006",
+        "split": "test",
+        "source": "synthetic",
+        "actual_type": "triangle",
+        "original_file": "shapes/triangle_006.png",
+        "mask_file": "masks/triangle_006.png",
+        "cutout_file": "cutouts/triangle_006.png",
+        "iou": 0.9789245617490644,
+        "predicted_type": "triangle",
+        "bounding_box": [
+            76,
+            74,
+            98,
+            106
+        ],
+        "width": 98,
+        "height": 106,
+        "area": 4931.5,
+        "perimeter": 336.63,
+        "vertices": 3,
+        "circularity": 0.5469,
+        "aspect_ratio": 0.8741,
+        "center": [
+            136,
+            123
+        ],
+        "color_rgb": [
+            228,
+            122,
+            195
+        ]
+    },
+    {
+        "id": "triangle_011",
+        "split": "test",
+        "source": "synthetic",
+        "actual_type": "triangle",
+        "original_file": "shapes/triangle_011.png",
+        "mask_file": "masks/triangle_011.png",
+        "cutout_file": "cutouts/triangle_011.png",
+        "iou": 0.9665349755984197,
+        "predicted_type": "triangle",
+        "bounding_box": [
+            34,
+            33,
+            128,
+            78
+        ],
+        "width": 128,
+        "height": 78,
+        "area": 4166.5,
+        "perimeter": 327.75,
+        "vertices": 3,
+        "circularity": 0.4874,
+        "aspect_ratio": 0.497,
+        "center": [
+            98,
+            75
+        ],
+        "color_rgb": [
+            144,
+            92,
+            81
+        ]
+    },
+    {
+        "id": "triangle_004",
+        "split": "test",
+        "source": "synthetic",
+        "actual_type": "triangle",
+        "original_file": "shapes/triangle_004.png",
+        "mask_file": "masks/triangle_004.png",
+        "cutout_file": "cutouts/triangle_004.png",
+        "iou": 0.971261309207025,
+        "predicted_type": "triangle",
+        "bounding_box": [
+            122,
+            79,
+            121,
+            109
+        ],
+        "width": 121,
+        "height": 109,
+        "area": 5485.0,
+        "perimeter": 365.79,
+        "vertices": 3,
+        "circularity": 0.5151,
+        "aspect_ratio": 0.7022,
+        "center": [
+            182,
+            139
+        ],
+        "color_rgb": [
+            215,
+            46,
+            47
+        ]
+    },
+    {
+        "id": "triangle_012",
+        "split": "test",
+        "source": "synthetic",
+        "actual_type": "triangle",
+        "original_file": "shapes/triangle_012.png",
+        "mask_file": "masks/triangle_012.png",
+        "cutout_file": "cutouts/triangle_012.png",
+        "iou": 0.9849632690541782,
+        "predicted_type": "triangle",
+        "bounding_box": [
+            77,
+            71,
+            141,
+            122
+        ],
+        "width": 141,
+        "height": 122,
+        "area": 8519.5,
+        "perimeter": 440.58,
+        "vertices": 3,
+        "circularity": 0.5515,
+        "aspect_ratio": 0.8643,
+        "center": [
+            147,
+            151
+        ],
+        "color_rgb": [
+            34,
+            34,
+            34
+        ]
+    },
+    {
+        "id": "triangle_009",
+        "split": "test",
+        "source": "synthetic",
+        "actual_type": "triangle",
+        "original_file": "shapes/triangle_009.png",
+        "mask_file": "masks/triangle_009.png",
+        "cutout_file": "cutouts/triangle_009.png",
+        "iou": 0.9837724935732648,
+        "predicted_type": "triangle",
+        "bounding_box": [
+            58,
+            77,
+            104,
+            119
+        ],
+        "width": 104,
+        "height": 119,
+        "area": 6061.5,
+        "perimeter": 372.29,
+        "vertices": 3,
+        "circularity": 0.5496,
+        "aspect_ratio": 0.8695,
+        "center": [
+            125,
+            135
+        ],
+        "color_rgb": [
+            228,
+            122,
+            195
+        ]
+    },
+    {
+        "id": "triangle_022",
+        "split": "test",
+        "source": "synthetic",
+        "actual_type": "triangle",
+        "original_file": "shapes/triangle_022.png",
+        "mask_file": "masks/triangle_022.png",
+        "cutout_file": "cutouts/triangle_022.png",
+        "iou": 0.9641492025833663,
+        "predicted_type": "triangle",
+        "bounding_box": [
+            24,
+            79,
+            186,
+            80
+        ],
+        "width": 186,
+        "height": 80,
+        "area": 7400.0,
+        "perimeter": 436.62,
+        "vertices": 3,
+        "circularity": 0.4878,
+        "aspect_ratio": 0.427,
+        "center": [
+            116,
+            131
+        ],
+        "color_rgb": [
+            228,
+            123,
+            196
+        ]
+    },
+    {
+        "id": "triangle_019",
+        "split": "test",
+        "source": "synthetic",
+        "actual_type": "triangle",
+        "original_file": "shapes/triangle_019.png",
+        "mask_file": "masks/triangle_019.png",
+        "cutout_file": "cutouts/triangle_019.png",
+        "iou": 0.9635873229939312,
+        "predicted_type": "triangle",
+        "bounding_box": [
+            49,
+            129,
+            103,
+            58
+        ],
+        "width": 103,
+        "height": 58,
+        "area": 2837.5,
+        "perimeter": 281.1,
+        "vertices": 3,
+        "circularity": 0.4513,
+        "aspect_ratio": 0.5744,
+        "center": [
+            114,
+            161
+        ],
+        "color_rgb": [
+            216,
+            48,
+            49
+        ]
+    },
+    {
+        "id": "triangle_016",
+        "split": "test",
+        "source": "synthetic",
+        "actual_type": "triangle",
+        "original_file": "shapes/triangle_016.png",
+        "mask_file": "masks/triangle_016.png",
+        "cutout_file": "cutouts/triangle_016.png",
+        "iou": 0.9769494850416871,
+        "predicted_type": "triangle",
+        "bounding_box": [
+            84,
+            78,
+            64,
+            125
+        ],
+        "width": 64,
+        "height": 125,
+        "area": 3921.5,
+        "perimeter": 337.1,
+        "vertices": 3,
+        "circularity": 0.4337,
+        "aspect_ratio": 0.5081,
+        "center": [
+            115,
+            160
+        ],
+        "color_rgb": [
+            228,
+            122,
+            196
+        ]
+    },
+    {
+        "id": "triangle_020",
+        "split": "test",
+        "source": "synthetic",
+        "actual_type": "triangle",
+        "original_file": "shapes/triangle_020.png",
+        "mask_file": "masks/triangle_020.png",
+        "cutout_file": "cutouts/triangle_020.png",
+        "iou": 0.9577500636294223,
+        "predicted_type": "triangle",
+        "bounding_box": [
+            135,
+            94,
+            98,
+            79
+        ],
+        "width": 98,
+        "height": 79,
+        "area": 3792.0,
+        "perimeter": 304.31,
+        "vertices": 3,
+        "circularity": 0.5146,
+        "aspect_ratio": 0.8041,
+        "center": [
+            167,
+            146
+        ],
+        "color_rgb": [
+            38,
+            38,
+            38
+        ]
+    },
+    {
+        "id": "triangle_005",
+        "split": "test",
+        "source": "synthetic",
+        "actual_type": "triangle",
+        "original_file": "shapes/triangle_005.png",
+        "mask_file": "masks/triangle_005.png",
+        "cutout_file": "cutouts/triangle_005.png",
+        "iou": 0.9934735938170889,
+        "predicted_type": "triangle",
+        "bounding_box": [
+            70,
+            31,
+            127,
+            181
+        ],
+        "width": 127,
+        "height": 181,
+        "area": 11401.0,
+        "perimeter": 538.19,
+        "vertices": 3,
+        "circularity": 0.4946,
+        "aspect_ratio": 0.7,
+        "center": [
+            112,
+            150
+        ],
+        "color_rgb": [
+            34,
+            121,
+            181
+        ]
+    },
+    {
+        "id": "triangle_001",
+        "split": "test",
+        "source": "synthetic",
+        "actual_type": "triangle",
+        "original_file": "shapes/triangle_001.png",
+        "mask_file": "masks/triangle_001.png",
+        "cutout_file": "cutouts/triangle_001.png",
+        "iou": 0.9706158909261872,
+        "predicted_type": "triangle",
+        "bounding_box": [
+            30,
+            29,
+            92,
+            126
+        ],
+        "width": 92,
+        "height": 126,
+        "area": 4115.5,
+        "perimeter": 340.03,
+        "vertices": 3,
+        "circularity": 0.4473,
+        "aspect_ratio": 0.4856,
+        "center": [
+            78,
+            81
+        ],
+        "color_rgb": [
+            114,
+            114,
+            114
+        ]
+    },
+    {
+        "id": "triangle_007",
+        "split": "test",
+        "source": "synthetic",
+        "actual_type": "triangle",
+        "original_file": "shapes/triangle_007.png",
+        "mask_file": "masks/triangle_007.png",
+        "cutout_file": "cutouts/triangle_007.png",
+        "iou": 0.980630284396618,
+        "predicted_type": "triangle",
+        "bounding_box": [
+            105,
+            31,
+            80,
+            177
+        ],
+        "width": 80,
+        "height": 177,
+        "area": 6328.0,
+        "perimeter": 417.45,
+        "vertices": 3,
+        "circularity": 0.4563,
+        "aspect_ratio": 0.4048,
+        "center": [
+            152,
+            121
+        ],
+        "color_rgb": [
+            113,
+            113,
+            113
+        ]
+    }
+]

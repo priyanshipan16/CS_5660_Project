@@ -1,0 +1,7 @@
+{
+    "grayscale_threshold": 245,
+    "contour_epsilon": 0.02,
+    "square_aspect_ratio": 0.95,
+    "circle_circularity": 0.8,
+    "circle_min_vertices": 7
+}
