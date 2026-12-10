@@ -1,0 +1,13 @@
+image_id,expected_shape,predicted_shape,extraction_success,correct,method,vertices,circularity,aspect_ratio,error
+luis_circle_01,circle,circle,True,True,enhanced_adaptive,8,0.8706,0.8168,
+luis_circle_02,circle,circle,True,True,color + grabcut,8,0.8732,0.9906,
+luis_polygon_01,polygon,polygon,True,True,enhanced_adaptive,5,0.7947,0.9683,
+luis_rectangle_01,rectangle,rectangle,True,True,color + grabcut,4,0.7413,0.599,
+luis_square_01,square,square,True,True,enhanced_adaptive,4,0.666,0.9614,
+luis_triangle_01,triangle,triangle,True,True,color + grabcut,3,0.5587,0.8713,
+priyanshi_circle_01,circle,circle,True,True,color + grabcut,8,0.8437,0.8605,
+priyanshi_polygon_01,polygon,polygon,True,True,color + grabcut,6,0.7059,0.822,
+priyanshi_rectangle_01,rectangle,rectangle,True,True,color + grabcut,4,0.5433,0.2636,
+priyanshi_square_01,square,square,True,True,color + grabcut,4,0.7113,0.9666,
+priyanshi_triangle_01,triangle,triangle,True,True,color + grabcut,3,0.5386,0.9938,
+priyanshi_triangle_02,triangle,triangle,True,True,color + grabcut,3,0.395,0.3505,

@@ -1,0 +1,56 @@
+{
+    "version": "1.0",
+    "freeze_date": "2026-12-10",
+    "image_resolution": [
+        256,
+        256
+    ],
+    "baseline_extraction": {
+        "thresholding": "Otsu",
+        "color_space": "HSV",
+        "morphological_kernel": [
+            5,
+            5
+        ],
+        "minimum_area_ratio": 0.005,
+        "maximum_area_ratio": 0.8
+    },
+    "grabcut": {
+        "iterations": 5,
+        "minimum_mask_agreement": 0.85
+    },
+    "enhanced_fallback": {
+        "background_sigma": 15,
+        "normalization_scale": 220,
+        "clahe_clip_limit": 2.0,
+        "clahe_tile_grid": [
+            8,
+            8
+        ],
+        "adaptive_block_size": 31,
+        "adaptive_constant": 7,
+        "minimum_solidity": 0.65,
+        "morphological_kernel": [
+            5,
+            5
+        ]
+    },
+    "classification": {
+        "polygon_approximation_factor": 0.02,
+        "square_aspect_ratio": 0.95,
+        "circle_minimum_vertices": 7,
+        "circle_minimum_circularity": 0.8
+    },
+    "development_contributors": [
+        "priyanshi",
+        "luis"
+    ],
+    "development_results": {
+        "images": 12,
+        "baseline_accuracy": 0.75,
+        "improved_accuracy": 1.0,
+        "extraction_rate": 1.0,
+        "regressions": 0
+    },
+    "independent_evaluation": "pending"
+}
