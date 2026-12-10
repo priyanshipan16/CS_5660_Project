@@ -1,0 +1,13 @@
+image_id,filename,contributor,expected_shape,image_path,dataset_split
+luis_circle_01,luis_circle_01.jpeg,luis,circle,data/real_raw/luis_circle_01.jpeg,development
+luis_circle_02,luis_circle_02.png,luis,circle,data/real_raw/luis_circle_02.png,development
+luis_polygon_01,luis_polygon_01.jpeg,luis,polygon,data/real_raw/luis_polygon_01.jpeg,development
+luis_rectangle_01,luis_rectangle_01.png,luis,rectangle,data/real_raw/luis_rectangle_01.png,development
+luis_square_01,luis_square_01.jpeg,luis,square,data/real_raw/luis_square_01.jpeg,development
+luis_triangle_01,luis_triangle_01.png,luis,triangle,data/real_raw/luis_triangle_01.png,development
+priyanshi_circle_01,priyanshi_circle_01.jpeg,priyanshi,circle,data/real_raw/priyanshi_circle_01.jpeg,development
+priyanshi_polygon_01,priyanshi_polygon_01.jpeg,priyanshi,polygon,data/real_raw/priyanshi_polygon_01.jpeg,development
+priyanshi_rectangle_01,priyanshi_rectangle_01.jpeg,priyanshi,rectangle,data/real_raw/priyanshi_rectangle_01.jpeg,development
+priyanshi_square_01,priyanshi_square_01.jpeg,priyanshi,square,data/real_raw/priyanshi_square_01.jpeg,development
+priyanshi_triangle_01,priyanshi_triangle_01.jpeg,priyanshi,triangle,data/real_raw/priyanshi_triangle_01.jpeg,development
+priyanshi_triangle_02,priyanshi_triangle_02.png,priyanshi,triangle,data/real_raw/priyanshi_triangle_02.png,development
