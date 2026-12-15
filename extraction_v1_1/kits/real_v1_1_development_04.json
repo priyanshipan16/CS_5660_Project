@@ -1,0 +1,159 @@
+{
+    "kit_id": "real_v1_1_development_04",
+    "split": "development",
+    "num_shapes": 8,
+    "shapes": [
+        {
+            "id": "jesus_circle_02",
+            "file": "real_raw/jesus_circle_02.jpg",
+            "type": "circle",
+            "source": "contributed",
+            "contributor": "jesus",
+            "rgb": [
+                41,
+                47,
+                52
+            ],
+            "center_x": 193,
+            "center_y": 249,
+            "width_px": 227,
+            "height_px": 228,
+            "area_px": 40064.0,
+            "n_vertices": 8,
+            "cutout_file": "real_processed/cutouts/jesus_circle_02.png"
+        },
+        {
+            "id": "priyanshi_square_01",
+            "file": "real_raw/priyanshi_square_01.jpeg",
+            "type": "square",
+            "source": "contributed",
+            "contributor": "priyanshi",
+            "rgb": [
+                252,
+                77,
+                154
+            ],
+            "center_x": 125,
+            "center_y": 126,
+            "width_px": 172,
+            "height_px": 171,
+            "area_px": 22249.0,
+            "n_vertices": 4,
+            "cutout_file": "real_processed/cutouts/priyanshi_square_01.png"
+        },
+        {
+            "id": "kazim_rectangle_01",
+            "file": "real_raw/Kazim_rectangle_01.jpeg",
+            "type": "rectangle",
+            "source": "contributed",
+            "contributor": "kazim",
+            "rgb": [
+                160,
+                159,
+                153
+            ],
+            "center_x": 132,
+            "center_y": 131,
+            "width_px": 56,
+            "height_px": 109,
+            "area_px": 5504.0,
+            "n_vertices": 4,
+            "cutout_file": "real_processed/cutouts/kazim_rectangle_01.png"
+        },
+        {
+            "id": "kazim_circle_01",
+            "file": "real_raw/kazim_circle_01.jpg",
+            "type": "circle",
+            "source": "contributed",
+            "contributor": "kazim",
+            "rgb": [
+                214,
+                122,
+                25
+            ],
+            "center_x": 138,
+            "center_y": 124,
+            "width_px": 106,
+            "height_px": 110,
+            "area_px": 8996.5,
+            "n_vertices": 8,
+            "cutout_file": "real_processed/cutouts/kazim_circle_01.png"
+        },
+        {
+            "id": "alex_triangle",
+            "file": "real_raw/alex_triangle.png",
+            "type": "triangle",
+            "source": "contributed",
+            "contributor": "alex",
+            "rgb": [
+                127,
+                111,
+                113
+            ],
+            "center_x": 119,
+            "center_y": 98,
+            "width_px": 72,
+            "height_px": 96,
+            "area_px": 2629.0,
+            "n_vertices": 3,
+            "cutout_file": "real_processed/cutouts/alex_triangle.png"
+        },
+        {
+            "id": "priyanshi_polygon_01",
+            "file": "real_raw/priyanshi_polygon_01.jpeg",
+            "type": "polygon",
+            "source": "contributed",
+            "contributor": "priyanshi",
+            "rgb": [
+                95,
+                100,
+                124
+            ],
+            "center_x": 134,
+            "center_y": 124,
+            "width_px": 97,
+            "height_px": 110,
+            "area_px": 7274.0,
+            "n_vertices": 6,
+            "cutout_file": "real_processed/cutouts/priyanshi_polygon_01.png"
+        },
+        {
+            "id": "alex_square",
+            "file": "real_raw/alex_square.png",
+            "type": "square",
+            "source": "contributed",
+            "contributor": "alex",
+            "rgb": [
+                254,
+                72,
+                3
+            ],
+            "center_x": 135,
+            "center_y": 108,
+            "width_px": 84,
+            "height_px": 83,
+            "area_px": 6801.0,
+            "n_vertices": 4,
+            "cutout_file": "real_processed/cutouts/alex_square.png"
+        },
+        {
+            "id": "alex_rectangle_2",
+            "file": "real_raw/alex_rectangle_2.png",
+            "type": "rectangle",
+            "source": "contributed",
+            "contributor": "alex",
+            "rgb": [
+                1,
+                255,
+                45
+            ],
+            "center_x": 110,
+            "center_y": 105,
+            "width_px": 65,
+            "height_px": 109,
+            "area_px": 6912.0,
+            "n_vertices": 4,
+            "cutout_file": "real_processed/cutouts/alex_rectangle_2.png"
+        }
+    ]
+}

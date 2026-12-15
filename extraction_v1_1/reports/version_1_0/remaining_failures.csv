@@ -1,0 +1,10 @@
+image_id,expected_shape,predicted_shape_baseline,extraction_success_baseline,correct_baseline,method_baseline,vertices_baseline,circularity_baseline,aspect_ratio_baseline,error_baseline,predicted_shape_improved,extraction_success_improved,correct_improved,method_improved,vertices_improved,circularity_improved,aspect_ratio_improved,error_improved
+jesus_circle_01,circle,unknown,False,False,failed,,,,,unknown,False,False,failed,,,,
+jesus_circle_02,circle,unknown,False,False,failed,,,,,unknown,False,False,failed,,,,
+jesus_rectangle_01,rectangle,unknown,False,False,failed,,,,,unknown,False,False,failed,,,,
+jesus_square_01,square,unknown,False,False,failed,,,,,unknown,False,False,failed,,,,
+jesus_square_02,square,unknown,False,False,failed,,,,,unknown,False,False,failed,,,,
+jesus_triangle_01,triangle,unknown,False,False,failed,,,,,unknown,False,False,failed,,,,
+kazim_polygon_02,polygon,unknown,False,False,failed,,,,,unknown,False,False,failed,,,,
+kazim_square_01,square,unknown,False,False,failed,,,,,unknown,False,False,failed,,,,
+kazim_triangle_01,triangle,unknown,False,False,failed,,,,,unknown,False,False,failed,,,,
