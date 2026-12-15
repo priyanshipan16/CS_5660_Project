@@ -1,0 +1,4 @@
+version,total_images,successful_extractions,correct_classifications,extraction_rate,classification_accuracy
+Baseline,30,14,14,46.67,46.67
+Version 1.0,30,21,21,70.0,70.0
+Version 1.1,30,27,25,90.0,83.33

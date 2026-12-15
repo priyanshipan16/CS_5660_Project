@@ -1,0 +1,16 @@
+image_id,correct,kit_eligible,quality_note
+alex_circle,True,True,Visually acceptable
+alex_polygon,True,True,Minor irregularities along shape boundary
+alex_rectangle,True,True,Visually acceptable
+alex_rectangle_2,True,True,Visually acceptable
+alex_square,True,True,Visually acceptable
+alex_triangle,True,True,Minor irregularities along shape boundary
+kazim_circle_01,True,True,Visually acceptable
+kazim_polygon_01,True,False,Significant unwanted background artifact
+kazim_rectangle_01,True,True,Visually acceptable
+jesus_rectangle_01,True,True,Visually acceptable
+jesus_square_02,False,False,Incorrect classification
+kazim_polygon_02,True,True,Visually acceptable
+kazim_triangle_01,True,True,Visually acceptable
+kazim_square_01,False,False,Incorrect classification
+jesus_circle_02,True,True,Small missing section along lower boundary

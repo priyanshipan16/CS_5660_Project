@@ -1,0 +1,542 @@
+[
+    {
+        "id": "alex_circle",
+        "split": "development",
+        "source": "contributed",
+        "contributor": "alex",
+        "actual_type": "circle",
+        "original_file": "real_raw/alex_circle.png",
+        "mask_file": "real_processed/masks/alex_circle.png",
+        "cutout_file": "real_processed/cutouts/alex_circle.png",
+        "extraction_method": "color + grabcut",
+        "iou": null,
+        "predicted_type": "circle",
+        "bounding_box": [
+            120,
+            143,
+            55,
+            55
+        ],
+        "width": 55,
+        "height": 55,
+        "area": 2368.0,
+        "perimeter": 180.85,
+        "vertices": 8,
+        "circularity": 0.9098,
+        "aspect_ratio": 1.0,
+        "center": [
+            146,
+            170
+        ],
+        "color_rgb": [
+            6,
+            3,
+            233
+        ],
+        "correct": true
+    },
+    {
+        "id": "alex_polygon",
+        "split": "development",
+        "source": "contributed",
+        "contributor": "alex",
+        "actual_type": "polygon",
+        "original_file": "real_raw/alex_polygon.png",
+        "mask_file": "real_processed/masks/alex_polygon.png",
+        "cutout_file": "real_processed/cutouts/alex_polygon.png",
+        "extraction_method": "enhanced_adaptive",
+        "iou": null,
+        "predicted_type": "polygon",
+        "bounding_box": [
+            104,
+            67,
+            58,
+            71
+        ],
+        "width": 58,
+        "height": 71,
+        "area": 2417.0,
+        "perimeter": 218.31,
+        "vertices": 7,
+        "circularity": 0.6373,
+        "aspect_ratio": 0.8501,
+        "center": [
+            133,
+            98
+        ],
+        "color_rgb": [
+            107,
+            94,
+            95
+        ],
+        "correct": true
+    },
+    {
+        "id": "alex_rectangle",
+        "split": "development",
+        "source": "contributed",
+        "contributor": "alex",
+        "actual_type": "rectangle",
+        "original_file": "real_raw/alex_rectangle.png",
+        "mask_file": "real_processed/masks/alex_rectangle.png",
+        "cutout_file": "real_processed/cutouts/alex_rectangle.png",
+        "extraction_method": "grayscale + grabcut",
+        "iou": null,
+        "predicted_type": "rectangle",
+        "bounding_box": [
+            91,
+            49,
+            85,
+            142
+        ],
+        "width": 85,
+        "height": 142,
+        "area": 11570.0,
+        "perimeter": 446.49,
+        "vertices": 4,
+        "circularity": 0.7293,
+        "aspect_ratio": 0.5957,
+        "center": [
+            133,
+            118
+        ],
+        "color_rgb": [
+            111,
+            107,
+            106
+        ],
+        "correct": true
+    },
+    {
+        "id": "alex_rectangle_2",
+        "split": "development",
+        "source": "contributed",
+        "contributor": "alex",
+        "actual_type": "rectangle",
+        "original_file": "real_raw/alex_rectangle_2.png",
+        "mask_file": "real_processed/masks/alex_rectangle_2.png",
+        "cutout_file": "real_processed/cutouts/alex_rectangle_2.png",
+        "extraction_method": "color + grabcut",
+        "iou": null,
+        "predicted_type": "rectangle",
+        "bounding_box": [
+            78,
+            51,
+            65,
+            109
+        ],
+        "width": 65,
+        "height": 109,
+        "area": 6912.0,
+        "perimeter": 344.0,
+        "vertices": 4,
+        "circularity": 0.734,
+        "aspect_ratio": 0.5926,
+        "center": [
+            110,
+            105
+        ],
+        "color_rgb": [
+            1,
+            255,
+            45
+        ],
+        "correct": true
+    },
+    {
+        "id": "alex_square",
+        "split": "development",
+        "source": "contributed",
+        "contributor": "alex",
+        "actual_type": "square",
+        "original_file": "real_raw/alex_square.png",
+        "mask_file": "real_processed/masks/alex_square.png",
+        "cutout_file": "real_processed/cutouts/alex_square.png",
+        "extraction_method": "color + grabcut",
+        "iou": null,
+        "predicted_type": "square",
+        "bounding_box": [
+            94,
+            68,
+            84,
+            83
+        ],
+        "width": 84,
+        "height": 83,
+        "area": 6801.0,
+        "perimeter": 327.66,
+        "vertices": 4,
+        "circularity": 0.7961,
+        "aspect_ratio": 0.988,
+        "center": [
+            135,
+            108
+        ],
+        "color_rgb": [
+            254,
+            72,
+            3
+        ],
+        "correct": true
+    },
+    {
+        "id": "alex_triangle",
+        "split": "development",
+        "source": "contributed",
+        "contributor": "alex",
+        "actual_type": "triangle",
+        "original_file": "real_raw/alex_triangle.png",
+        "mask_file": "real_processed/masks/alex_triangle.png",
+        "cutout_file": "real_processed/cutouts/alex_triangle.png",
+        "extraction_method": "enhanced_adaptive",
+        "iou": null,
+        "predicted_type": "triangle",
+        "bounding_box": [
+            90,
+            39,
+            72,
+            96
+        ],
+        "width": 72,
+        "height": 96,
+        "area": 2629.0,
+        "perimeter": 282.59,
+        "vertices": 3,
+        "circularity": 0.4137,
+        "aspect_ratio": 0.4196,
+        "center": [
+            119,
+            98
+        ],
+        "color_rgb": [
+            127,
+            111,
+            113
+        ],
+        "correct": true
+    },
+    {
+        "id": "kazim_circle_01",
+        "split": "development",
+        "source": "contributed",
+        "contributor": "kazim",
+        "actual_type": "circle",
+        "original_file": "real_raw/kazim_circle_01.jpg",
+        "mask_file": "real_processed/masks/kazim_circle_01.png",
+        "cutout_file": "real_processed/cutouts/kazim_circle_01.png",
+        "extraction_method": "color + grabcut",
+        "iou": null,
+        "predicted_type": "circle",
+        "bounding_box": [
+            86,
+            70,
+            106,
+            110
+        ],
+        "width": 106,
+        "height": 110,
+        "area": 8996.5,
+        "perimeter": 354.78,
+        "vertices": 8,
+        "circularity": 0.8982,
+        "aspect_ratio": 0.9633,
+        "center": [
+            138,
+            124
+        ],
+        "color_rgb": [
+            214,
+            122,
+            25
+        ],
+        "correct": true
+    },
+    {
+        "id": "kazim_polygon_01",
+        "split": "development",
+        "source": "contributed",
+        "contributor": "kazim",
+        "actual_type": "polygon",
+        "original_file": "real_raw/kazim_polygon_01.jpeg",
+        "mask_file": "real_processed/masks/kazim_polygon_01.png",
+        "cutout_file": "real_processed/cutouts/kazim_polygon_01.png",
+        "extraction_method": "enhanced_adaptive",
+        "iou": null,
+        "predicted_type": "polygon",
+        "bounding_box": [
+            99,
+            78,
+            149,
+            123
+        ],
+        "width": 149,
+        "height": 123,
+        "area": 7554.0,
+        "perimeter": 638.62,
+        "vertices": 8,
+        "circularity": 0.2328,
+        "aspect_ratio": 0.6522,
+        "center": [
+            142,
+            134
+        ],
+        "color_rgb": [
+            157,
+            155,
+            149
+        ],
+        "correct": true
+    },
+    {
+        "id": "kazim_rectangle_01",
+        "split": "development",
+        "source": "contributed",
+        "contributor": "kazim",
+        "actual_type": "rectangle",
+        "original_file": "real_raw/Kazim_rectangle_01.jpeg",
+        "mask_file": "real_processed/masks/kazim_rectangle_01.png",
+        "cutout_file": "real_processed/cutouts/kazim_rectangle_01.png",
+        "extraction_method": "enhanced_adaptive",
+        "iou": null,
+        "predicted_type": "rectangle",
+        "bounding_box": [
+            105,
+            77,
+            56,
+            109
+        ],
+        "width": 56,
+        "height": 109,
+        "area": 5504.0,
+        "perimeter": 323.94,
+        "vertices": 4,
+        "circularity": 0.6591,
+        "aspect_ratio": 0.4954,
+        "center": [
+            132,
+            131
+        ],
+        "color_rgb": [
+            160,
+            159,
+            153
+        ],
+        "correct": true
+    },
+    {
+        "id": "jesus_rectangle_01",
+        "split": "development",
+        "source": "contributed",
+        "contributor": "jesus",
+        "actual_type": "rectangle",
+        "original_file": "real_raw/jesus_rectangle_01.jpg",
+        "mask_file": "real_processed/masks/jesus_rectangle_01.png",
+        "cutout_file": "real_processed/cutouts/jesus_rectangle_01.png",
+        "extraction_method": "lab_color_fallback",
+        "iou": null,
+        "predicted_type": "rectangle",
+        "bounding_box": [
+            143,
+            13,
+            109,
+            493
+        ],
+        "width": 109,
+        "height": 493,
+        "area": 50401.0,
+        "perimeter": 1181.05,
+        "vertices": 4,
+        "circularity": 0.4541,
+        "aspect_ratio": 0.2179,
+        "center": [
+            196,
+            260
+        ],
+        "color_rgb": [
+            205,
+            204,
+            202
+        ],
+        "correct": true
+    },
+    {
+        "id": "jesus_square_02",
+        "split": "development",
+        "source": "contributed",
+        "contributor": "jesus",
+        "actual_type": "square",
+        "original_file": "real_raw/jesus_square_02.jpg",
+        "mask_file": "real_processed/masks/jesus_square_02.png",
+        "cutout_file": "real_processed/cutouts/jesus_square_02.png",
+        "extraction_method": "lab_color_fallback",
+        "iou": null,
+        "predicted_type": "rectangle",
+        "bounding_box": [
+            60,
+            46,
+            373,
+            312
+        ],
+        "width": 373,
+        "height": 312,
+        "area": 99340.0,
+        "perimeter": 1295.71,
+        "vertices": 4,
+        "circularity": 0.7436,
+        "aspect_ratio": 0.8313,
+        "center": [
+            245,
+            207
+        ],
+        "color_rgb": [
+            191,
+            192,
+            188
+        ],
+        "correct": false
+    },
+    {
+        "id": "kazim_polygon_02",
+        "split": "development",
+        "source": "contributed",
+        "contributor": "kazim",
+        "actual_type": "polygon",
+        "original_file": "real_raw/kazim_polygon_02.jpg",
+        "mask_file": "real_processed/masks/kazim_polygon_02.png",
+        "cutout_file": "real_processed/cutouts/kazim_polygon_02.png",
+        "extraction_method": "lab_color_fallback",
+        "iou": null,
+        "predicted_type": "polygon",
+        "bounding_box": [
+            137,
+            88,
+            218,
+            223
+        ],
+        "width": 218,
+        "height": 223,
+        "area": 32827.5,
+        "perimeter": 723.94,
+        "vertices": 5,
+        "circularity": 0.7871,
+        "aspect_ratio": 0.9702,
+        "center": [
+            239,
+            204
+        ],
+        "color_rgb": [
+            201,
+            176,
+            34
+        ],
+        "correct": true
+    },
+    {
+        "id": "kazim_triangle_01",
+        "split": "development",
+        "source": "contributed",
+        "contributor": "kazim",
+        "actual_type": "triangle",
+        "original_file": "real_raw/kazim_triangle_01.jpg",
+        "mask_file": "real_processed/masks/kazim_triangle_01.png",
+        "cutout_file": "real_processed/cutouts/kazim_triangle_01.png",
+        "extraction_method": "lab_color_fallback",
+        "iou": null,
+        "predicted_type": "triangle",
+        "bounding_box": [
+            163,
+            97,
+            188,
+            191
+        ],
+        "width": 188,
+        "height": 191,
+        "area": 17305.0,
+        "perimeter": 619.27,
+        "vertices": 3,
+        "circularity": 0.5671,
+        "aspect_ratio": 0.8768,
+        "center": [
+            270,
+            205
+        ],
+        "color_rgb": [
+            56,
+            142,
+            69
+        ],
+        "correct": true
+    },
+    {
+        "id": "kazim_square_01",
+        "split": "development",
+        "source": "contributed",
+        "contributor": "kazim",
+        "actual_type": "square",
+        "original_file": "real_raw/Kazim_square_01.jpeg",
+        "mask_file": "real_processed/masks/kazim_square_01.png",
+        "cutout_file": "real_processed/cutouts/kazim_square_01.png",
+        "extraction_method": "edge_fallback",
+        "iou": null,
+        "predicted_type": "rectangle",
+        "bounding_box": [
+            185,
+            113,
+            150,
+            186
+        ],
+        "width": 150,
+        "height": 186,
+        "area": 26652.5,
+        "perimeter": 667.01,
+        "vertices": 4,
+        "circularity": 0.7528,
+        "aspect_ratio": 0.8122,
+        "center": [
+            259,
+            205
+        ],
+        "color_rgb": [
+            164,
+            163,
+            158
+        ],
+        "correct": false
+    },
+    {
+        "id": "jesus_circle_02",
+        "split": "development",
+        "source": "contributed",
+        "contributor": "jesus",
+        "actual_type": "circle",
+        "original_file": "real_raw/jesus_circle_02.jpg",
+        "mask_file": "real_processed/masks/jesus_circle_02.png",
+        "cutout_file": "real_processed/cutouts/jesus_circle_02.png",
+        "extraction_method": "dark_object_fallback",
+        "iou": null,
+        "predicted_type": "circle",
+        "bounding_box": [
+            81,
+            137,
+            227,
+            228
+        ],
+        "width": 227,
+        "height": 228,
+        "area": 40064.0,
+        "perimeter": 781.7,
+        "vertices": 8,
+        "circularity": 0.8239,
+        "aspect_ratio": 0.9956,
+        "center": [
+            193,
+            249
+        ],
+        "color_rgb": [
+            41,
+            47,
+            52
+        ],
+        "correct": true
+    }
+]

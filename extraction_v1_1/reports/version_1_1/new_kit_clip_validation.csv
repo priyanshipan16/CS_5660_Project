@@ -1,0 +1,6 @@
+kit_id,shapes,recognizability_score,predicted_concept,valid_score,valid_concept
+real_v1_1_development_01,7,1.0907335308729671e-05,a house,True,True
+real_v1_1_development_02,8,6.39160571154207e-05,a rocket,True,True
+real_v1_1_development_03,8,1.0727903827500995e-05,a face,True,True
+real_v1_1_development_04,8,1.3750591278949287e-05,an umbrella,True,True
+real_v1_1_development_05,8,3.2047097192844376e-05,a house,True,True

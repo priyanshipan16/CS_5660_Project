@@ -1,0 +1,458 @@
+[
+    {
+        "id": "luis_circle_01",
+        "file": "real_raw/luis_circle_01.jpeg",
+        "type": "circle",
+        "source": "contributed",
+        "contributor": "luis",
+        "rgb": [
+            142,
+            135,
+            129
+        ],
+        "center_x": 114,
+        "center_y": 127,
+        "width_px": 108,
+        "height_px": 132,
+        "area_px": 11108.5,
+        "n_vertices": 8,
+        "cutout_file": "real_processed/cutouts/luis_circle_01.png"
+    },
+    {
+        "id": "luis_circle_02",
+        "file": "real_raw/luis_circle_02.png",
+        "type": "circle",
+        "source": "contributed",
+        "contributor": "luis",
+        "rgb": [
+            241,
+            0,
+            0
+        ],
+        "center_x": 127,
+        "center_y": 127,
+        "width_px": 212,
+        "height_px": 214,
+        "area_px": 36059.0,
+        "n_vertices": 8,
+        "cutout_file": "real_processed/cutouts/luis_circle_02.png"
+    },
+    {
+        "id": "luis_polygon_01",
+        "file": "real_raw/luis_polygon_01.jpeg",
+        "type": "polygon",
+        "source": "contributed",
+        "contributor": "luis",
+        "rgb": [
+            148,
+            122,
+            119
+        ],
+        "center_x": 128,
+        "center_y": 126,
+        "width_px": 92,
+        "height_px": 91,
+        "area_px": 5799.5,
+        "n_vertices": 5,
+        "cutout_file": "real_processed/cutouts/luis_polygon_01.png"
+    },
+    {
+        "id": "luis_rectangle_01",
+        "file": "real_raw/luis_rectangle_01.png",
+        "type": "rectangle",
+        "source": "contributed",
+        "contributor": "luis",
+        "rgb": [
+            84,
+            141,
+            211
+        ],
+        "center_x": 128,
+        "center_y": 125,
+        "width_px": 203,
+        "height_px": 122,
+        "area_px": 24440.0,
+        "n_vertices": 4,
+        "cutout_file": "real_processed/cutouts/luis_rectangle_01.png"
+    },
+    {
+        "id": "luis_square_01",
+        "file": "real_raw/luis_square_01.jpeg",
+        "type": "square",
+        "source": "contributed",
+        "contributor": "luis",
+        "rgb": [
+            117,
+            112,
+            125
+        ],
+        "center_x": 141,
+        "center_y": 129,
+        "width_px": 86,
+        "height_px": 91,
+        "area_px": 6240.5,
+        "n_vertices": 4,
+        "cutout_file": "real_processed/cutouts/luis_square_01.png"
+    },
+    {
+        "id": "luis_triangle_01",
+        "file": "real_raw/luis_triangle_01.png",
+        "type": "triangle",
+        "source": "contributed",
+        "contributor": "luis",
+        "rgb": [
+            252,
+            200,
+            54
+        ],
+        "center_x": 127,
+        "center_y": 151,
+        "width_px": 172,
+        "height_px": 150,
+        "area_px": 13040.0,
+        "n_vertices": 3,
+        "cutout_file": "real_processed/cutouts/luis_triangle_01.png"
+    },
+    {
+        "id": "priyanshi_circle_01",
+        "file": "real_raw/priyanshi_circle_01.jpeg",
+        "type": "circle",
+        "source": "contributed",
+        "contributor": "priyanshi",
+        "rgb": [
+            143,
+            72,
+            76
+        ],
+        "center_x": 125,
+        "center_y": 136,
+        "width_px": 130,
+        "height_px": 112,
+        "area_px": 11415.0,
+        "n_vertices": 8,
+        "cutout_file": "real_processed/cutouts/priyanshi_circle_01.png"
+    },
+    {
+        "id": "priyanshi_polygon_01",
+        "file": "real_raw/priyanshi_polygon_01.jpeg",
+        "type": "polygon",
+        "source": "contributed",
+        "contributor": "priyanshi",
+        "rgb": [
+            95,
+            100,
+            124
+        ],
+        "center_x": 134,
+        "center_y": 124,
+        "width_px": 97,
+        "height_px": 110,
+        "area_px": 7274.0,
+        "n_vertices": 6,
+        "cutout_file": "real_processed/cutouts/priyanshi_polygon_01.png"
+    },
+    {
+        "id": "priyanshi_rectangle_01",
+        "file": "real_raw/priyanshi_rectangle_01.jpeg",
+        "type": "rectangle",
+        "source": "contributed",
+        "contributor": "priyanshi",
+        "rgb": [
+            216,
+            43,
+            40
+        ],
+        "center_x": 127,
+        "center_y": 126,
+        "width_px": 130,
+        "height_px": 35,
+        "area_px": 4350.5,
+        "n_vertices": 4,
+        "cutout_file": "real_processed/cutouts/priyanshi_rectangle_01.png"
+    },
+    {
+        "id": "priyanshi_square_01",
+        "file": "real_raw/priyanshi_square_01.jpeg",
+        "type": "square",
+        "source": "contributed",
+        "contributor": "priyanshi",
+        "rgb": [
+            252,
+            77,
+            154
+        ],
+        "center_x": 125,
+        "center_y": 126,
+        "width_px": 172,
+        "height_px": 171,
+        "area_px": 22249.0,
+        "n_vertices": 4,
+        "cutout_file": "real_processed/cutouts/priyanshi_square_01.png"
+    },
+    {
+        "id": "priyanshi_triangle_01",
+        "file": "real_raw/priyanshi_triangle_01.jpeg",
+        "type": "triangle",
+        "source": "contributed",
+        "contributor": "priyanshi",
+        "rgb": [
+            126,
+            116,
+            105
+        ],
+        "center_x": 131,
+        "center_y": 125,
+        "width_px": 87,
+        "height_px": 131,
+        "area_px": 5467.0,
+        "n_vertices": 3,
+        "cutout_file": "real_processed/cutouts/priyanshi_triangle_01.png"
+    },
+    {
+        "id": "priyanshi_triangle_02",
+        "file": "real_raw/priyanshi_triangle_02.png",
+        "type": "triangle",
+        "source": "contributed",
+        "contributor": "priyanshi",
+        "rgb": [
+            246,
+            140,
+            123
+        ],
+        "center_x": 116,
+        "center_y": 158,
+        "width_px": 132,
+        "height_px": 198,
+        "area_px": 9876.5,
+        "n_vertices": 3,
+        "cutout_file": "real_processed/cutouts/priyanshi_triangle_02.png"
+    },
+    {
+        "id": "alex_circle",
+        "file": "real_raw/alex_circle.png",
+        "type": "circle",
+        "source": "contributed",
+        "contributor": "alex",
+        "rgb": [
+            6,
+            3,
+            233
+        ],
+        "center_x": 146,
+        "center_y": 170,
+        "width_px": 55,
+        "height_px": 55,
+        "area_px": 2368.0,
+        "n_vertices": 8,
+        "cutout_file": "real_processed/cutouts/alex_circle.png"
+    },
+    {
+        "id": "alex_polygon",
+        "file": "real_raw/alex_polygon.png",
+        "type": "polygon",
+        "source": "contributed",
+        "contributor": "alex",
+        "rgb": [
+            107,
+            94,
+            95
+        ],
+        "center_x": 133,
+        "center_y": 98,
+        "width_px": 58,
+        "height_px": 71,
+        "area_px": 2417.0,
+        "n_vertices": 7,
+        "cutout_file": "real_processed/cutouts/alex_polygon.png"
+    },
+    {
+        "id": "alex_rectangle",
+        "file": "real_raw/alex_rectangle.png",
+        "type": "rectangle",
+        "source": "contributed",
+        "contributor": "alex",
+        "rgb": [
+            111,
+            107,
+            106
+        ],
+        "center_x": 133,
+        "center_y": 118,
+        "width_px": 85,
+        "height_px": 142,
+        "area_px": 11570.0,
+        "n_vertices": 4,
+        "cutout_file": "real_processed/cutouts/alex_rectangle.png"
+    },
+    {
+        "id": "alex_rectangle_2",
+        "file": "real_raw/alex_rectangle_2.png",
+        "type": "rectangle",
+        "source": "contributed",
+        "contributor": "alex",
+        "rgb": [
+            1,
+            255,
+            45
+        ],
+        "center_x": 110,
+        "center_y": 105,
+        "width_px": 65,
+        "height_px": 109,
+        "area_px": 6912.0,
+        "n_vertices": 4,
+        "cutout_file": "real_processed/cutouts/alex_rectangle_2.png"
+    },
+    {
+        "id": "alex_square",
+        "file": "real_raw/alex_square.png",
+        "type": "square",
+        "source": "contributed",
+        "contributor": "alex",
+        "rgb": [
+            254,
+            72,
+            3
+        ],
+        "center_x": 135,
+        "center_y": 108,
+        "width_px": 84,
+        "height_px": 83,
+        "area_px": 6801.0,
+        "n_vertices": 4,
+        "cutout_file": "real_processed/cutouts/alex_square.png"
+    },
+    {
+        "id": "alex_triangle",
+        "file": "real_raw/alex_triangle.png",
+        "type": "triangle",
+        "source": "contributed",
+        "contributor": "alex",
+        "rgb": [
+            127,
+            111,
+            113
+        ],
+        "center_x": 119,
+        "center_y": 98,
+        "width_px": 72,
+        "height_px": 96,
+        "area_px": 2629.0,
+        "n_vertices": 3,
+        "cutout_file": "real_processed/cutouts/alex_triangle.png"
+    },
+    {
+        "id": "kazim_circle_01",
+        "file": "real_raw/kazim_circle_01.jpg",
+        "type": "circle",
+        "source": "contributed",
+        "contributor": "kazim",
+        "rgb": [
+            214,
+            122,
+            25
+        ],
+        "center_x": 138,
+        "center_y": 124,
+        "width_px": 106,
+        "height_px": 110,
+        "area_px": 8996.5,
+        "n_vertices": 8,
+        "cutout_file": "real_processed/cutouts/kazim_circle_01.png"
+    },
+    {
+        "id": "kazim_rectangle_01",
+        "file": "real_raw/Kazim_rectangle_01.jpeg",
+        "type": "rectangle",
+        "source": "contributed",
+        "contributor": "kazim",
+        "rgb": [
+            160,
+            159,
+            153
+        ],
+        "center_x": 132,
+        "center_y": 131,
+        "width_px": 56,
+        "height_px": 109,
+        "area_px": 5504.0,
+        "n_vertices": 4,
+        "cutout_file": "real_processed/cutouts/kazim_rectangle_01.png"
+    },
+    {
+        "id": "jesus_rectangle_01",
+        "file": "real_raw/jesus_rectangle_01.jpg",
+        "type": "rectangle",
+        "source": "contributed",
+        "contributor": "jesus",
+        "rgb": [
+            205,
+            204,
+            202
+        ],
+        "center_x": 196,
+        "center_y": 260,
+        "width_px": 109,
+        "height_px": 493,
+        "area_px": 50401.0,
+        "n_vertices": 4,
+        "cutout_file": "real_processed/cutouts/jesus_rectangle_01.png"
+    },
+    {
+        "id": "kazim_polygon_02",
+        "file": "real_raw/kazim_polygon_02.jpg",
+        "type": "polygon",
+        "source": "contributed",
+        "contributor": "kazim",
+        "rgb": [
+            201,
+            176,
+            34
+        ],
+        "center_x": 239,
+        "center_y": 204,
+        "width_px": 218,
+        "height_px": 223,
+        "area_px": 32827.5,
+        "n_vertices": 5,
+        "cutout_file": "real_processed/cutouts/kazim_polygon_02.png"
+    },
+    {
+        "id": "kazim_triangle_01",
+        "file": "real_raw/kazim_triangle_01.jpg",
+        "type": "triangle",
+        "source": "contributed",
+        "contributor": "kazim",
+        "rgb": [
+            56,
+            142,
+            69
+        ],
+        "center_x": 270,
+        "center_y": 205,
+        "width_px": 188,
+        "height_px": 191,
+        "area_px": 17305.0,
+        "n_vertices": 3,
+        "cutout_file": "real_processed/cutouts/kazim_triangle_01.png"
+    },
+    {
+        "id": "jesus_circle_02",
+        "file": "real_raw/jesus_circle_02.jpg",
+        "type": "circle",
+        "source": "contributed",
+        "contributor": "jesus",
+        "rgb": [
+            41,
+            47,
+            52
+        ],
+        "center_x": 193,
+        "center_y": 249,
+        "width_px": 227,
+        "height_px": 228,
+        "area_px": 40064.0,
+        "n_vertices": 8,
+        "cutout_file": "real_processed/cutouts/jesus_circle_02.png"
+    }
+]

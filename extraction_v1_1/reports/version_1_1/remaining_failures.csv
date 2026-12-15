@@ -1,0 +1,6 @@
+image_id,expected_shape,predicted_shape,extraction_success,correct,method,vertices,circularity,aspect_ratio,error
+jesus_circle_01,circle,unknown,False,False,failed,,,,
+jesus_square_01,square,unknown,False,False,failed,,,,
+jesus_square_02,square,rectangle,True,False,lab_color_fallback,4.0,0.7436,0.8313,
+jesus_triangle_01,triangle,unknown,False,False,failed,,,,
+kazim_square_01,square,rectangle,True,False,edge_fallback,4.0,0.7528,0.8122,
